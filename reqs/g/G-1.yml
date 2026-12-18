@@ -1,0 +1,24 @@
+active: true
+derived: false
+header: |
+  G-1: No ticket is published without explicit human approval
+level: 1.0
+links:
+- BO-1: iN3TDFx0HTeuruXgv47X0qVtbHcKXlq5C0Q9DkQrnXE=
+- BO-4: cfNLDSslQ1yRuFPR69Ap0GYLNX7gnb7g9eWiJyELUnY=
+- BO-5: Ez2otwl9nG24SD3Nmdqg-kzMp6MDAS6Hu_CbQzN7xkE=
+normative: true
+ref: publish.go
+reviewed: tFojMPdsZxIuuJLgZwgG8fHwjHmzzFBWOrdAszdSCgM=
+text: |
+  Statement: No ticket is published without an explicit human approval. Measurement: count of published tickets with an approver identity and approval timestamp; automated audit query. Threshold: 100%, zero exceptions.
+
+  Traces to: guardrail on BO-1, BO-4, BO-5; enforced by BR-01, FR-10; PO-11
+
+  Source: A1 Table 6
+
+  Verification: automated audit query over published tickets
+
+  Implementation: triage/publish.go, models/candidate.go
+
+  Label: G | Priority: Must | Slice: Yes

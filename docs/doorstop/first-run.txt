@@ -1,0 +1,21 @@
+building tree...
+loading documents...
+validating items...
+ERROR: FR: FR-03: external reference not found: models/signal.go, triage/ingest.go, database/migrations/0001_01_01_000004_create_signals_table.go
+ERROR: FR: FR-04: external reference not found: ai/ai.go, triage/ingest.go, models/quarantine.go, database/migrations/0001_01_01_000007_create_audits_and_quarantines_tables.go
+ERROR: FR: FR-05: external reference not found: triage/ingest.go, triage/review.go
+ERROR: FR: FR-10: external reference not found: triage/review.go, handlers/candidates/review.go
+ERROR: FR: FR-15: external reference not found: triage/publish.go, github/github.go, models/issue.go
+ERROR: FR: FR-20: external reference not found: models/user.go, database/migrations/0001_01_01_000003_add_role_to_users_table.go, database/seeders/seeders.go, handlers/roles/roles.go, bootstrap/app.go
+ERROR: FR: FR-21: external reference not found: triage/audit.go, models/audit.go, database/migrations/0001_01_01_000007_create_audits_and_quarantines_tables.go, handlers/audits/audits.go, resources/js/pages/Audits/Index.tsx
+ERROR: NFR: NFR-05: external reference not found: triage/publish.go, database/migrations/0001_01_01_000006_create_issues_table.go
+ERROR: NFR: NFR-07: external reference not found: triage/audit.go, resources/js/pages/Audits/Index.tsx
+ERROR: UREQ: UREQ-01: external reference not found: handlers/candidates/candidates.go, resources/js/pages/Candidates/Show.tsx
+ERROR: G: G-1: external reference not found: triage/publish.go, models/candidate.go
+ERROR: BR: BR-01: external reference not found: triage/review.go, triage/publish.go, handlers/candidates/review.go, resources/js/pages/Candidates/Show.tsx
+ERROR: BR: BR-02: external reference not found: triage/ingest.go, triage/review.go, models/candidate.go
+ERROR: UC: UC-01: external reference not found: handlers/signals/signals.go, triage/ingest.go, ai/ai.go, fixtures/
+ERROR: UC: UC-02: external reference not found: handlers/candidates/{candidates,review,publish}.go, triage/{review,publish}.go, resources/js/pages/Candidates/*
+ERROR: BREQ: BREQ-01: external reference not found: triage/ingest.go, handlers/signals/signals.go, fixtures/*.md, resources/js/pages/Candidates/*
+ERROR: BREQ: BREQ-04: external reference not found: github/github.go, triage/publish.go, models/issue.go, database/migrations/0001_01_01_000006_create_issues_table.go
+ERROR: BREQ: BREQ-05: external reference not found: triage/review.go, triage/audit.go, resources/js/pages/Candidates/Show.tsx, resources/js/pages/Audits/Index.tsx

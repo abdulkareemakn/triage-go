@@ -1,0 +1,22 @@
+active: true
+derived: false
+header: |
+  UREQ-01: Decide on a candidate in one place in under three minutes
+level: 1.0
+links:
+- BO-5: Ez2otwl9nG24SD3Nmdqg-kzMp6MDAS6Hu_CbQzN7xkE=
+normative: true
+ref: candidates.go
+reviewed: fHAsf4baUg9SkmcirIuQGIsUSCSq4dPVcGNU-eRHmdE=
+text: |
+  Statement: As a reviewer, I want to see a candidate, its evidence, confidence reason, and related issues in one place so that I can decide in under three minutes.
+
+  Traces to: STK-02, STK-03; ES-05; BO-5; FR-07, FR-08 (not imported)
+
+  Source: Q-09, Q-19
+
+  Verification: usability test, review time
+
+  Implementation: handlers/candidates/candidates.go, resources/js/pages/Candidates/Show.tsx
+
+  Label: UREQ | Priority: Must | Slice: Partial (single candidate view)

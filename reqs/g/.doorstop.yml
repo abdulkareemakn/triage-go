@@ -1,0 +1,6 @@
+settings:
+  digits: '1'
+  itemformat: yaml
+  parent: BO
+  prefix: G
+  sep: '-'

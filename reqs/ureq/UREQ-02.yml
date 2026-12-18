@@ -1,0 +1,20 @@
+active: true
+derived: false
+header: |
+  UREQ-02: Approve a P1 from the bot with the same permissions and audit
+level: 1.1
+links:
+- BR-01: 3LsY8Tt4pAzJpQ4pAjQOIBziJ25aBKpOJNLnOJZXwiY=
+normative: true
+ref: ''
+reviewed: zMuFZzLqHwrJMdNK8tEKnnd0p7nVBAYstGWvnM5_yr4=
+text: |
+  Statement: As an on-call engineer, I want to review and approve a P1 or P2 candidate from Discord or Telegram, with a confirmation step, so that I do not need a laptop during an incident.
+
+  Traces to: STK-06; ES-06; BR-01; FR-12 (not imported)
+
+  Source: Q-13, Q-19
+
+  Verification: bot action parity test (specified only; bot is out of the demo slice)
+
+  Label: UREQ | Priority: Must | Slice: No

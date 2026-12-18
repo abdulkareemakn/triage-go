@@ -1,0 +1,23 @@
+active: true
+derived: false
+header: |
+  FR-01: Accept meeting notes and feedback inputs
+level: 1.0
+links:
+- BREQ-01: LX5Vyg0F0ahDVgaoLFHY4tKpZxPSypt5Wo4G8TUQlUc=
+- UC-01: pcSZv44Jo69Bx3KAahZ3zOr5xhHd3gkuphKL4SxR-Wo=
+normative: true
+ref: signals.go
+reviewed: oOyaT-56ac1zOc9lFpm3loYMklEQGzQ37aQdab3g8lI=
+text: |
+  Statement: The system shall accept meeting notes or transcripts as pasted text or file upload, and aggregated feedback as a CSV or JSON import or an authenticated API push, preserving the source title, date, author or account reference, and workspace identifier.
+
+  Traces to: BREQ-01; UC-01; BR-04 (not imported)
+
+  Source: Q-01, Q-03; D-01
+
+  Verification: upload and import test; source fields retained
+
+  Implementation: handlers/signals/signals.go
+
+  Label: FR | Priority: Must | Slice: Partial (pasted text only; no file upload, CSV, JSON or API push)

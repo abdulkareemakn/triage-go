@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head><title>doc-TST</title>
+  <meta charset="utf-8" />
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <link rel="stylesheet" href="../template/bootstrap.min.css" />
+  <link rel="stylesheet" href="../template/general.css" />
+  <link type="text/css" rel="stylesheet" href="../template/doorstop.css" />
+  <!-- Load MathJax 3 from the template directory -->
+  <script src="../template/tex-mml-chtml.js" id="MathJax-script" async></script>
+  <!-- MathJax 3 Configuration -->
+  <script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+  </script>
+</head>
+<body>
+
+  <header class="navbar navbar-expand-lg navbar-dark bd-navbar sticky-top text-bg-secondary">
+  <nav class="container-xxl bd-gutter flex-wrap flex-lg-nowrap" aria-label="Document attributes">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Documents</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../traceability.html">Traceability</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contents
+            </a>
+            <ul class="dropdown-menu" style="max-height: 70vh; overflow-y: auto;">
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#toc"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="toc">Table of Contents</a>
+                </li>
+                    <ul>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#TST-01"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="TST-01">1.0 TST-01: TestPublishWithoutApprovalIsRejected (TST-01)</a>
+                </li>
+                    <ul>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#TST-02"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="TST-02">1.1 TST-02: TestReviewerCannotApprove (TST-02)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#TST-03"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="TST-03">1.2 TST-03: TestLowConfidenceNeedsAnAnswerOrOverrideBeforeApproval (TST-03)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#TST-04"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="TST-04">1.3 TST-04: TestP1ApprovalRequiresConfirmationAndAWrittenNote (TST-04)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#TST-05"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="TST-05">1.4 TST-05: TestPublishRetryCreatesExactlyOneIssue (TST-05)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#TST-06"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="TST-06">1.5 TST-06: TestInvalidModelOutputIsQuarantinedWithNoCandidate (TST-06)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#TST-07"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="TST-07">1.6 TST-07: TestEveryStateChangeWritesAnAuditRecord (TST-07)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#TST-08"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="TST-08">1.7 TST-08: TestFixturesLandInTheExpectedReviewState (TST-08)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#TST-09"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="TST-09">1.8 TST-09: TestIngestNormalisesTheSignalRecord (TST-09)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#TST-10"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="TST-10">1.9 TST-10: TestRoleSwitcherLogsInTheSeededRole (TST-10)</a>
+                </li>
+                </ul>
+                </ul>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <!-- Insert logotype. -->
+            <img src="../template/logo-black-white.png" alt="Doorstop" height="128"
+              class="d-inline-block align-text-top">
+          </div>
+        </div>
+        <div class="col-6 align-self-center">
+          <div class="bd-lead text-nowrap text-center">
+            <span class="text-monospace"><strong>doc-TST</strong></span>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">Ref</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">By</span>
+            <p><span class="text-monospace">-</span></p>
+            <span class="text-muted">Issue</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </nav>
+</header>
+<div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+  <main class="bd-main order-1">
+    <div class="bd-intro ps-lg-4">
+      <H1><p>Test document for development of <em>Doorstop</em></p></H1>
+      <h1 id="TST-01">1.0 TST-01: TestPublishWithoutApprovalIsRejected <small>(TST-01)</small></h1>
+<p>Test: TestPublishWithoutApprovalIsRejected</p>
+<p>Verifies the requirements listed in TRACEABILITY.md for this test (see links).</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 8)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BR.html#BR-01">BR-01 BR-01: Publication needs explicit Publisher approval (P1 needs confirmation and note)</a>, <a href="BREQ.html#BREQ-05">BREQ-05 BREQ-05: Human approval boundary and audit record</a>, <a href="G.html#G-1">G-1 G-1: No ticket is published without explicit human approval</a></p>
+<h2 id="TST-02">1.1 TST-02: TestReviewerCannotApprove <small>(TST-02)</small></h2>
+<p>Test: TestReviewerCannotApprove</p>
+<p>Verifies the requirements listed in TRACEABILITY.md for this test (see links).</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 8)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BR.html#BR-01">BR-01 BR-01: Publication needs explicit Publisher approval (P1 needs confirmation and note)</a>, <a href="FR.html#FR-10">FR-10 FR-10: Approve requires Publisher; reject requires a reason</a>, <a href="FR.html#FR-20">FR-20 FR-20: Roles and workspace-scoped permissions</a>, <a href="G.html#G-1">G-1 G-1: No ticket is published without explicit human approval</a></p>
+<h2 id="TST-03">1.2 TST-03: TestLowConfidenceNeedsAnAnswerOrOverrideBeforeApproval <small>(TST-03)</small></h2>
+<p>Test: TestLowConfidenceNeedsAnAnswerOrOverrideBeforeApproval</p>
+<p>Verifies the requirements listed in TRACEABILITY.md for this test (see links).</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 8)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BR.html#BR-02">BR-02 BR-02: Low confidence or a missing field requires follow-up</a>, <a href="FR.html#FR-05">FR-05 FR-05: Low confidence marks "Needs follow-up"</a>, <a href="FR.html#FR-10">FR-10 FR-10: Approve requires Publisher; reject requires a reason</a></p>
+<h2 id="TST-04">1.3 TST-04: TestP1ApprovalRequiresConfirmationAndAWrittenNote <small>(TST-04)</small></h2>
+<p>Test: TestP1ApprovalRequiresConfirmationAndAWrittenNote</p>
+<p>Verifies the requirements listed in TRACEABILITY.md for this test (see links).</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 8)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BR.html#BR-01">BR-01 BR-01: Publication needs explicit Publisher approval (P1 needs confirmation and note)</a>, <a href="FR.html#FR-10">FR-10 FR-10: Approve requires Publisher; reject requires a reason</a></p>
+<h2 id="TST-05">1.4 TST-05: TestPublishRetryCreatesExactlyOneIssue <small>(TST-05)</small></h2>
+<p>Test: TestPublishRetryCreatesExactlyOneIssue</p>
+<p>Verifies the requirements listed in TRACEABILITY.md for this test (see links).</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 8)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BREQ.html#BREQ-04">BREQ-04 BREQ-04: Publish into the existing tracker</a>, <a href="FR.html#FR-15">FR-15 FR-15: Idempotent publish to the external tracker</a>, <a href="NFR.html#NFR-05">NFR-05 NFR-05: Reliability and data integrity</a>, <a href="UC.html#UC-02">UC-02 UC-02: Review and publish from the web application</a></p>
+<h2 id="TST-06">1.5 TST-06: TestInvalidModelOutputIsQuarantinedWithNoCandidate <small>(TST-06)</small></h2>
+<p>Test: TestInvalidModelOutputIsQuarantinedWithNoCandidate</p>
+<p>Verifies the requirements listed in TRACEABILITY.md for this test (see links).</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 8)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="FR.html#FR-04">FR-04 FR-04: AI extraction with schema validation</a>, <a href="UC.html#UC-01">UC-01 UC-01: Ingest a signal and create a candidate</a></p>
+<h2 id="TST-07">1.6 TST-07: TestEveryStateChangeWritesAnAuditRecord <small>(TST-07)</small></h2>
+<p>Test: TestEveryStateChangeWritesAnAuditRecord</p>
+<p>Verifies the requirements listed in TRACEABILITY.md for this test (see links).</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 8)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BREQ.html#BREQ-05">BREQ-05 BREQ-05: Human approval boundary and audit record</a>, <a href="FR.html#FR-21">FR-21 FR-21: Audit log of every state transition</a>, <a href="NFR.html#NFR-07">NFR-07 NFR-07: Auditability</a>, <a href="UC.html#UC-02">UC-02 UC-02: Review and publish from the web application</a></p>
+<h2 id="TST-08">1.7 TST-08: TestFixturesLandInTheExpectedReviewState <small>(TST-08)</small></h2>
+<p>Test: TestFixturesLandInTheExpectedReviewState</p>
+<p>Verifies the requirements listed in TRACEABILITY.md for this test (see links).</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 8)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BREQ.html#BREQ-01">BREQ-01 BREQ-01: Capture signals as reviewable, tracked work</a>, <a href="FR.html#FR-05">FR-05 FR-05: Low confidence marks "Needs follow-up"</a>, <a href="UC.html#UC-01">UC-01 UC-01: Ingest a signal and create a candidate</a></p>
+<h2 id="TST-09">1.8 TST-09: TestIngestNormalisesTheSignalRecord <small>(TST-09)</small></h2>
+<p>Test: TestIngestNormalisesTheSignalRecord</p>
+<p>Verifies the requirements listed in TRACEABILITY.md for this test (see links).</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 8)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BREQ.html#BREQ-01">BREQ-01 BREQ-01: Capture signals as reviewable, tracked work</a>, <a href="FR.html#FR-01">FR-01 FR-01: Accept meeting notes and feedback inputs</a>, <a href="FR.html#FR-03">FR-03 FR-03: Normalise every input into a common signal record</a></p>
+<h2 id="TST-10">1.9 TST-10: TestRoleSwitcherLogsInTheSeededRole <small>(TST-10)</small></h2>
+<p>Test: TestRoleSwitcherLogsInTheSeededRole</p>
+<p>Verifies the requirements listed in TRACEABILITY.md for this test (see links).</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 8)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="FR.html#FR-20">FR-20 FR-20: Roles and workspace-scoped permissions</a></p>
+    </div>
+  </main>
+</div>
+<script src="../template/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

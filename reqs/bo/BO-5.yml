@@ -1,0 +1,19 @@
+active: true
+derived: false
+header: |
+  BO-5: Earn reviewer trust
+level: 1.3
+links: []
+normative: true
+ref: ''
+reviewed: Ez2otwl9nG24SD3Nmdqg-kzMp6MDAS6Hu_CbQzN7xkE=
+text: |
+  Statement: Earn reviewer trust and make Triage part of the weekly workflow. Metrics: share of candidates approved with at most one edit (baseline 52%, target at least 80%); weekly active reviewer rate (baseline 35%, target at least 70%); trust score (baseline 3.1, target at least 4.0); two quarters after pilot start.
+
+  Traces to: addresses BP-4; supported by PO-2, PO-4, PO-5, PO-6, PO-11
+
+  Source: A1 Table 5
+
+  Verification: candidate_edited / candidate_approved events plus trust survey
+
+  Label: BO | Priority: Must | Slice: No

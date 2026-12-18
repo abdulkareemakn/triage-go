@@ -1,0 +1,23 @@
+active: true
+derived: false
+header: |
+  BR-03: Duplicate decisions are made by a human, never auto-merged
+level: 1.2
+links:
+- BO-2: TwFaS99o8U1yZan5UsF767_AZK4NvYUeFchEm6daaFs=
+- BREQ-03: jF8vc2xpP1VERT1d6r3Ce6MYzwh7Wifc0-hQ0CVSE20=
+normative: true
+ref: ''
+reviewed: th1XbEKUI5UO7gqybMCuBcdQxivIM8wlpgoXLFVCbh8=
+text: |
+  Statement: When a candidate is linked to an existing issue, a human must choose link, merge, close, or publish with a reason. Automatic merging is prohibited.
+
+  Traces to: BREQ-03, BO-2; ES-10; enforced by FR-06; UC-01, UC-02
+
+  Rationale: A false merge hides work; a false duplicate is visible and recoverable.
+
+  Source: Q-05, Q-12
+
+  Verification: duplicate fixture requires link, merge, close, or reason
+
+  Label: BR | Priority: Must | Slice: No

@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: |
+  TST-10: TestRoleSwitcherLogsInTheSeededRole
+level: 1.9
+links:
+- FR-20: HFLq5e_VJnf-YYr_VqlICLxae9ja9q3LftbQoRoSXis=
+normative: true
+ref: triage_test.go
+reviewed: CiWkldm1JzN2X9RXl7ZF18TknIKpbJWEA7SncBcj2go=
+text: |
+  Test: TestRoleSwitcherLogsInTheSeededRole
+
+  Verifies the requirements listed in TRACEABILITY.md for this test (see links).

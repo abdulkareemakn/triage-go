@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: |
+  TST-09: TestIngestNormalisesTheSignalRecord
+level: 1.8
+links:
+- BREQ-01: LX5Vyg0F0ahDVgaoLFHY4tKpZxPSypt5Wo4G8TUQlUc=
+- FR-01: lmuPRbhqeNBjl98pkmRTIx4186wbKl1u6ULLtZBrm-Q=
+- FR-03: -4Qgxu46YkAMUaxLww7mGf51MYXzYcp4EHccvNo4laE=
+normative: true
+ref: triage_test.go
+reviewed: xkR8qu4Rde19ZMR9gnTP1muY_d9D6v3Tlf3PxAM9738=
+text: |
+  Test: TestIngestNormalisesTheSignalRecord
+
+  Verifies the requirements listed in TRACEABILITY.md for this test (see links).

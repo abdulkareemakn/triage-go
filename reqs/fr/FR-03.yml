@@ -1,0 +1,23 @@
+active: true
+derived: false
+header: |
+  FR-03: Normalise every input into a common signal record
+level: 1.1
+links:
+- BREQ-01: LX5Vyg0F0ahDVgaoLFHY4tKpZxPSypt5Wo4G8TUQlUc=
+- UC-01: pcSZv44Jo69Bx3KAahZ3zOr5xhHd3gkuphKL4SxR-Wo=
+normative: true
+ref: signal.go
+reviewed: q7UZim77CdcgFYpkLVzA6ix6bHMmxBO98Fi3O4tHvWM=
+text: |
+  Statement: The system shall normalise every accepted input into a common signal record containing tenant ID, source type, provenance, content hash, and received timestamp.
+
+  Traces to: BREQ-01; UC-01; BR-04 (not imported)
+
+  Source: Q-01, Q-06; D-01
+
+  Verification: schema inspection of the normalised signal record
+
+  Implementation: models/signal.go, triage/ingest.go, database/migrations/0001_01_01_000004_create_signals_table.go
+
+  Label: FR | Priority: Must | Slice: Yes

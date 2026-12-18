@@ -1,0 +1,30 @@
+building tree...
+loading documents...
+validating items...
+WARNING: FR: FR-04: suspect link: BR-02
+WARNING: FR: FR-05: suspect link: BR-02
+WARNING: FR: FR-10: suspect link: BR-02
+WARNING: FR: FR-11: suspect link: BR-02
+WARNING: TST: TST-03: suspect link: BR-02
+WARNING: BR: BR-02: unreviewed changes
+WARNING: UC: UC-01: suspect link: BR-02
+WARNING: UC: UC-02: suspect link: BR-02
+
+BO
+│   
+├── FR
+│   
+├── NFR
+│   
+├── UREQ
+│   
+├── G
+│   
+├── TST
+│   
+├── BR
+│   
+├── UC
+│   
+└── BREQ
+

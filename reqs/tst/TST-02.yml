@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: |
+  TST-02: TestReviewerCannotApprove
+level: 1.1
+links:
+- BR-01: 3LsY8Tt4pAzJpQ4pAjQOIBziJ25aBKpOJNLnOJZXwiY=
+- FR-10: B_c5S6c32YC5zx5-u0rTFpfKl_LErud7VD2mauWhBrI=
+- FR-20: HFLq5e_VJnf-YYr_VqlICLxae9ja9q3LftbQoRoSXis=
+- G-1: Ln5p2oE-oBY5HN1PRPvx2fVFBWBkshPAqZzP6bag3WU=
+normative: true
+ref: triage_test.go
+reviewed: vjZ4VQlOjlJo-mvNL7kDCv4c6ZIW1gJiU9rn9YOoCns=
+text: |
+  Test: TestReviewerCannotApprove
+
+  Verifies the requirements listed in TRACEABILITY.md for this test (see links).

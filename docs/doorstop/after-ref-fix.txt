@@ -1,0 +1,125 @@
+building tree...
+loading documents...
+validating items...
+WARNING: FR: FR-01: suspect link: BREQ-01
+WARNING: FR: FR-01: suspect link: UC-01
+WARNING: FR: FR-01: unreviewed changes
+WARNING: FR: FR-03: suspect link: BREQ-01
+WARNING: FR: FR-03: suspect link: UC-01
+WARNING: FR: FR-03: unreviewed changes
+WARNING: FR: FR-04: suspect link: BR-02
+WARNING: FR: FR-04: suspect link: BREQ-01
+WARNING: FR: FR-04: suspect link: UC-01
+WARNING: FR: FR-04: unreviewed changes
+WARNING: FR: FR-05: suspect link: BR-02
+WARNING: FR: FR-05: suspect link: BREQ-01
+WARNING: FR: FR-05: suspect link: UC-01
+WARNING: FR: FR-05: suspect link: UC-02
+WARNING: FR: FR-05: unreviewed changes
+WARNING: FR: FR-06: suspect link: UC-01
+WARNING: FR: FR-06: suspect link: UC-02
+WARNING: FR: FR-10: suspect link: BR-01
+WARNING: FR: FR-10: suspect link: BR-02
+WARNING: FR: FR-10: suspect link: BREQ-05
+WARNING: FR: FR-10: suspect link: G-1
+WARNING: FR: FR-10: suspect link: UC-02
+WARNING: FR: FR-10: unreviewed changes
+WARNING: FR: FR-11: suspect link: BR-02
+WARNING: FR: FR-11: suspect link: BREQ-01
+WARNING: FR: FR-11: suspect link: UC-02
+WARNING: FR: FR-15: suspect link: BR-01
+WARNING: FR: FR-15: suspect link: BREQ-04
+WARNING: FR: FR-15: suspect link: BREQ-05
+WARNING: FR: FR-15: suspect link: UC-02
+WARNING: FR: FR-15: unreviewed changes
+WARNING: FR: FR-20: suspect link: BREQ-05
+WARNING: FR: FR-20: unreviewed changes
+WARNING: FR: FR-21: suspect link: BREQ-05
+WARNING: FR: FR-21: suspect link: G-1
+WARNING: FR: FR-21: suspect link: NFR-07
+WARNING: FR: FR-21: suspect link: UC-02
+WARNING: FR: FR-21: unreviewed changes
+WARNING: NFR: NFR-05: suspect link: FR-15
+WARNING: NFR: NFR-05: unreviewed changes
+WARNING: NFR: NFR-07: suspect link: BR-01
+WARNING: NFR: NFR-07: suspect link: BREQ-05
+WARNING: NFR: NFR-07: unreviewed changes
+WARNING: UREQ: UREQ-01: unreviewed changes
+WARNING: UREQ: UREQ-02: suspect link: BR-01
+WARNING: G: G-1: unreviewed changes
+WARNING: TST: TST-01: suspect link: BR-01
+WARNING: TST: TST-01: suspect link: BREQ-05
+WARNING: TST: TST-01: suspect link: G-1
+WARNING: TST: TST-01: unreviewed changes
+WARNING: TST: TST-02: suspect link: BR-01
+WARNING: TST: TST-02: suspect link: FR-10
+WARNING: TST: TST-02: suspect link: FR-20
+WARNING: TST: TST-02: suspect link: G-1
+WARNING: TST: TST-02: unreviewed changes
+WARNING: TST: TST-03: suspect link: BR-02
+WARNING: TST: TST-03: suspect link: FR-05
+WARNING: TST: TST-03: suspect link: FR-10
+WARNING: TST: TST-03: unreviewed changes
+WARNING: TST: TST-04: suspect link: BR-01
+WARNING: TST: TST-04: suspect link: FR-10
+WARNING: TST: TST-04: unreviewed changes
+WARNING: TST: TST-05: suspect link: BREQ-04
+WARNING: TST: TST-05: suspect link: FR-15
+WARNING: TST: TST-05: suspect link: NFR-05
+WARNING: TST: TST-05: suspect link: UC-02
+WARNING: TST: TST-05: unreviewed changes
+WARNING: TST: TST-06: suspect link: FR-04
+WARNING: TST: TST-06: suspect link: UC-01
+WARNING: TST: TST-06: unreviewed changes
+WARNING: TST: TST-07: suspect link: BREQ-05
+WARNING: TST: TST-07: suspect link: FR-21
+WARNING: TST: TST-07: suspect link: NFR-07
+WARNING: TST: TST-07: suspect link: UC-02
+WARNING: TST: TST-07: unreviewed changes
+WARNING: TST: TST-08: suspect link: BREQ-01
+WARNING: TST: TST-08: suspect link: FR-05
+WARNING: TST: TST-08: suspect link: UC-01
+WARNING: TST: TST-08: unreviewed changes
+WARNING: TST: TST-09: suspect link: BREQ-01
+WARNING: TST: TST-09: suspect link: FR-01
+WARNING: TST: TST-09: suspect link: FR-03
+WARNING: TST: TST-09: unreviewed changes
+WARNING: TST: TST-10: suspect link: FR-20
+WARNING: TST: TST-10: unreviewed changes
+WARNING: BR: BR-01: suspect link: BREQ-05
+WARNING: BR: BR-01: suspect link: G-1
+WARNING: BR: BR-01: unreviewed changes
+WARNING: BR: BR-02: suspect link: BREQ-01
+WARNING: BR: BR-02: unreviewed changes
+WARNING: UC: UC-01: suspect link: BR-02
+WARNING: UC: UC-01: suspect link: BREQ-01
+WARNING: UC: UC-01: unreviewed changes
+WARNING: UC: UC-02: suspect link: BR-01
+WARNING: UC: UC-02: suspect link: BR-02
+WARNING: UC: UC-02: suspect link: BREQ-04
+WARNING: UC: UC-02: suspect link: BREQ-05
+WARNING: UC: UC-02: suspect link: UREQ-01
+WARNING: UC: UC-02: unreviewed changes
+WARNING: BREQ: BREQ-01: unreviewed changes
+WARNING: BREQ: BREQ-04: unreviewed changes
+WARNING: BREQ: BREQ-05: suspect link: G-1
+WARNING: BREQ: BREQ-05: unreviewed changes
+
+BO
+│   
+├── FR
+│   
+├── NFR
+│   
+├── UREQ
+│   
+├── G
+│   
+├── TST
+│   
+├── BR
+│   
+├── UC
+│   
+└── BREQ
+

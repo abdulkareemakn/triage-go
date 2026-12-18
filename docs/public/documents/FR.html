@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+<head><title>doc-FR</title>
+  <meta charset="utf-8" />
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <link rel="stylesheet" href="../template/bootstrap.min.css" />
+  <link rel="stylesheet" href="../template/general.css" />
+  <link type="text/css" rel="stylesheet" href="../template/doorstop.css" />
+  <!-- Load MathJax 3 from the template directory -->
+  <script src="../template/tex-mml-chtml.js" id="MathJax-script" async></script>
+  <!-- MathJax 3 Configuration -->
+  <script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+  </script>
+</head>
+<body>
+
+  <header class="navbar navbar-expand-lg navbar-dark bd-navbar sticky-top text-bg-secondary">
+  <nav class="container-xxl bd-gutter flex-wrap flex-lg-nowrap" aria-label="Document attributes">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Documents</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../traceability.html">Traceability</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contents
+            </a>
+            <ul class="dropdown-menu" style="max-height: 70vh; overflow-y: auto;">
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#toc"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="toc">Table of Contents</a>
+                </li>
+                    <ul>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#FR-01"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="FR-01">1.0 FR-01: Accept meeting notes and feedback inputs (FR-01)</a>
+                </li>
+                    <ul>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#FR-03"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="FR-03">1.1 FR-03: Normalise every input into a common signal record (FR-03)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#FR-04"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="FR-04">1.2 FR-04: AI extraction with schema validation (FR-04)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#FR-05"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="FR-05">1.3 FR-05: Low confidence marks &quot;Needs follow-up&quot; (FR-05)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#FR-06"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="FR-06">1.4 FR-06: Related items and human duplicate decision (FR-06)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#FR-10"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="FR-10">1.5 FR-10: Approve requires Publisher; reject requires a reason (FR-10)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#FR-11"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="FR-11">1.6 FR-11: Follow-up question lifecycle (FR-11)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#FR-15"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="FR-15">1.7 FR-15: Idempotent publish to the external tracker (FR-15)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#FR-20"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="FR-20">1.8 FR-20: Roles and workspace-scoped permissions (FR-20)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#FR-21"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="FR-21">1.9 FR-21: Audit log of every state transition (FR-21)</a>
+                </li>
+                </ul>
+                </ul>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <!-- Insert logotype. -->
+            <img src="../template/logo-black-white.png" alt="Doorstop" height="128"
+              class="d-inline-block align-text-top">
+          </div>
+        </div>
+        <div class="col-6 align-self-center">
+          <div class="bd-lead text-nowrap text-center">
+            <span class="text-monospace"><strong>doc-FR</strong></span>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">Ref</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">By</span>
+            <p><span class="text-monospace">-</span></p>
+            <span class="text-muted">Issue</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </nav>
+</header>
+<div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+  <main class="bd-main order-1">
+    <div class="bd-intro ps-lg-4">
+      <H1><p>Test document for development of <em>Doorstop</em></p></H1>
+      <h1 id="FR-01">1.0 FR-01: Accept meeting notes and feedback inputs <small>(FR-01)</small></h1>
+<p>Statement: The system shall accept meeting notes or transcripts as pasted text or file upload, and aggregated feedback as a CSV or JSON import or an authenticated API push, preserving the source title, date, author or account reference, and workspace identifier.</p>
+<p>Traces to: BREQ-01; UC-01; BR-04 (not imported)</p>
+<p>Source: Q-01, Q-03; D-01</p>
+<p>Verification: upload and import test; source fields retained</p>
+<p>Implementation: handlers/signals/signals.go</p>
+<p>Label: FR | Priority: Must | Slice: Partial (pasted text only; no file upload, CSV, JSON or API push)</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 15)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BREQ.html#BREQ-01">BREQ-01 BREQ-01: Capture signals as reviewable, tracked work</a>, <a href="UC.html#UC-01">UC-01 UC-01: Ingest a signal and create a candidate</a></p>
+<h2 id="FR-03">1.1 FR-03: Normalise every input into a common signal record <small>(FR-03)</small></h2>
+<p>Statement: The system shall normalise every accepted input into a common signal record containing tenant ID, source type, provenance, content hash, and received timestamp.</p>
+<p>Traces to: BREQ-01; UC-01; BR-04 (not imported)</p>
+<p>Source: Q-01, Q-06; D-01</p>
+<p>Verification: schema inspection of the normalised signal record</p>
+<p>Implementation: models/signal.go, triage/ingest.go, database/migrations/0001_01_01_000004_create_signals_table.go</p>
+<p>Label: FR | Priority: Must | Slice: Yes</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 44)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BREQ.html#BREQ-01">BREQ-01 BREQ-01: Capture signals as reviewable, tracked work</a>, <a href="UC.html#UC-01">UC-01 UC-01: Ingest a signal and create a candidate</a></p>
+<h2 id="FR-04">1.2 FR-04: AI extraction with schema validation <small>(FR-04)</small></h2>
+<p>Statement: The system shall use the configured AI orchestration service to propose a candidate title, description, priority, evidence, confidence, suggested assignee, and labels or components where the target supports them, and shall validate every response against the candidate schema, quarantining invalid or incomplete output without creating a partial candidate.</p>
+<p>Traces to: BREQ-01; UC-01; BR-02</p>
+<p>Source: Q-08 to Q-10; D-01</p>
+<p>Verification: golden-set extraction test; malformed output quarantined</p>
+<p>Implementation: ai/ai.go, triage/ingest.go, models/quarantine.go, database/migrations/0001_01_01_000007_create_audits_and_quarantines_tables.go</p>
+<p>Label: FR | Priority: Must | Slice: Yes</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 36)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BR.html#BR-02">BR-02 BR-02: Low confidence or a missing field requires follow-up</a>, <a href="BREQ.html#BREQ-01">BREQ-01 BREQ-01: Capture signals as reviewable, tracked work</a>, <a href="UC.html#UC-01">UC-01 UC-01: Ingest a signal and create a candidate</a></p>
+<h2 id="FR-05">1.3 FR-05: Low confidence marks "Needs follow-up" <small>(FR-05)</small></h2>
+<p>Statement: When confidence is below the workspace threshold or a required field is missing, the system shall mark the candidate "Needs follow-up", ask the source owner a question, and store the answer as evidence.</p>
+<p>Traces to: BREQ-01; UC-01, UC-02; BR-02</p>
+<p>Source: Q-11, Q-16</p>
+<p>Verification: low-confidence fixture enters follow-up; approval blocked</p>
+<p>Implementation: triage/ingest.go, triage/review.go</p>
+<p>Label: FR | Priority: Must | Slice: Yes</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 15)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BR.html#BR-02">BR-02 BR-02: Low confidence or a missing field requires follow-up</a>, <a href="BREQ.html#BREQ-01">BREQ-01 BREQ-01: Capture signals as reviewable, tracked work</a>, <a href="UC.html#UC-01">UC-01 UC-01: Ingest a signal and create a candidate</a>, <a href="UC.html#UC-02">UC-02 UC-02: Review and publish from the web application</a></p>
+<h2 id="FR-06">1.4 FR-06: Related items and human duplicate decision <small>(FR-06)</small></h2>
+<p>Statement: The system shall retrieve related feedback, Sentry events, candidates, and published tickets, show the top three with a similarity reason, present link, merge, close, or publish-with-reason options for a possible duplicate, record the reviewer's decision, and prohibit automatic merging.</p>
+<p>Traces to: BREQ-03; UC-01, UC-02; BR-03</p>
+<p>Source: Q-05, Q-07, Q-12; D-03, D-05</p>
+<p>Verification: related-item relevance test; no auto-merge</p>
+<p>Label: FR | Priority: Must | Slice: No</p>
+<p><em>Parent links:</em> <a href="BR.html#BR-03">BR-03 BR-03: Duplicate decisions are made by a human, never auto-merged</a>, <a href="BREQ.html#BREQ-03">BREQ-03 BREQ-03: Reduce duplicates without false merges</a>, <a href="UC.html#UC-01">UC-01 UC-01: Ingest a signal and create a candidate</a>, <a href="UC.html#UC-02">UC-02 UC-02: Review and publish from the web application</a></p>
+<h2 id="FR-10">1.5 FR-10: Approve requires Publisher; reject requires a reason <small>(FR-10)</small></h2>
+<p>Statement: The system shall allow a Publisher to approve and a Reviewer to reject a candidate; rejection shall require a reason, and approval shall re-check role, follow-up state, duplicate decision, and, for a P1, require a confirmation and a written note.</p>
+<p>Traces to: BREQ-05, G-1; UC-02, UC-03; BR-01, BR-02, BR-03</p>
+<p>Source: Q-16; D-01</p>
+<p>Verification: role matrix test; rejection requires a reason; P1 note required</p>
+<p>Implementation: triage/review.go, handlers/candidates/review.go</p>
+<p>Label: FR | Priority: Must | Slice: Yes</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 17)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BR.html#BR-01">BR-01 BR-01: Publication needs explicit Publisher approval (P1 needs confirmation and note)</a>, <a href="BR.html#BR-02">BR-02 BR-02: Low confidence or a missing field requires follow-up</a>, <a href="BR.html#BR-03">BR-03 BR-03: Duplicate decisions are made by a human, never auto-merged</a>, <a href="BREQ.html#BREQ-05">BREQ-05 BREQ-05: Human approval boundary and audit record</a>, <a href="G.html#G-1">G-1 G-1: No ticket is published without explicit human approval</a>, <a href="UC.html#UC-02">UC-02 UC-02: Review and publish from the web application</a></p>
+<h2 id="FR-11">1.6 FR-11: Follow-up question lifecycle <small>(FR-11)</small></h2>
+<p>Statement: The system shall allow reviewers to ask, answer, remind, and cancel follow-up questions, route them to the source owner, and keep the candidate waiting until answered or overridden.</p>
+<p>Traces to: BREQ-01; UC-02, UC-03; BR-02</p>
+<p>Source: Q-11, Q-16</p>
+<p>Verification: follow-up lifecycle test: ask, answer, remind, cancel, override</p>
+<p>Label: FR | Priority: Must | Slice: No</p>
+<p><em>Parent links:</em> <a href="BR.html#BR-02">BR-02 BR-02: Low confidence or a missing field requires follow-up</a>, <a href="BREQ.html#BREQ-01">BREQ-01 BREQ-01: Capture signals as reviewable, tracked work</a>, <a href="UC.html#UC-02">UC-02 UC-02: Review and publish from the web application</a></p>
+<h2 id="FR-15">1.7 FR-15: Idempotent publish to the external tracker <small>(FR-15)</small></h2>
+<p>Statement: After approval, the system shall create the external issue idempotently, store the provider, external ID, URL or key, mark the candidate as published, meter the ticket exactly once, and record the audit event.</p>
+<p>Traces to: BREQ-04, BREQ-05; UC-02, UC-03; BR-01, BR-05 (not imported)</p>
+<p>Source: Q-18, Q-20; D-03, D-05</p>
+<p>Verification: publish test; external key and URL stored; audit entry present</p>
+<p>Implementation: triage/publish.go, github/github.go, models/issue.go</p>
+<p>Label: FR | Priority: Must | Slice: Partial (GitHub only; no metering)</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 14)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BR.html#BR-01">BR-01 BR-01: Publication needs explicit Publisher approval (P1 needs confirmation and note)</a>, <a href="BREQ.html#BREQ-04">BREQ-04 BREQ-04: Publish into the existing tracker</a>, <a href="BREQ.html#BREQ-05">BREQ-05 BREQ-05: Human approval boundary and audit record</a>, <a href="UC.html#UC-02">UC-02 UC-02: Review and publish from the web application</a></p>
+<h2 id="FR-20">1.8 FR-20: Roles and workspace-scoped permissions <small>(FR-20)</small></h2>
+<p>Statement: The system shall create workspaces, invite members, assign Owner, Admin, Publisher, Reviewer, and Viewer roles, support membership in multiple workspaces, enforce permissions on every action, and scope every API request, query, search, and AI retrieval to the authenticated workspace.</p>
+<p>Traces to: BREQ-05; UC-05 (not imported); BR-04 (not imported)</p>
+<p>Source: Q-16, Q-17; D-01</p>
+<p>Verification: role matrix test; last-Owner protection; cross-tenant isolation</p>
+<p>Implementation: models/user.go, database/migrations/0001_01_01_000003_add_role_to_users_table.go, database/seeders/seeders.go, handlers/roles/roles.go, bootstrap/app.go</p>
+<p>Label: FR | Priority: Must | Slice: Partial (two roles, Reviewer and Publisher, one workspace)</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 49)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BREQ.html#BREQ-05">BREQ-05 BREQ-05: Human approval boundary and audit record</a></p>
+<h2 id="FR-21">1.9 FR-21: Audit log of every state transition <small>(FR-21)</small></h2>
+<p>Statement: The system shall record create, edit, follow-up, approve, reject, publish, role, integration, and billing events with actor, timestamp, before/after state, and correlation ID, and shall make the log immutable and exportable.</p>
+<p>Traces to: BREQ-05, G-1; UC-02, UC-03, UC-05; BR-04 (not imported); NFR-07</p>
+<p>Source: Q-17; D-01</p>
+<p>Verification: audit coverage test; immutable and exportable</p>
+<p>Implementation: triage/audit.go, models/audit.go, database/migrations/0001_01_01_000007_create_audits_and_quarantines_tables.go, handlers/audits/audits.go, resources/js/pages/Audits/Index.tsx</p>
+<p>Label: FR | Priority: Must | Slice: Partial (append-only log; no export)</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 17)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BREQ.html#BREQ-05">BREQ-05 BREQ-05: Human approval boundary and audit record</a>, <a href="G.html#G-1">G-1 G-1: No ticket is published without explicit human approval</a>, <a href="NFR.html#NFR-07">NFR-07 NFR-07: Auditability</a>, <a href="UC.html#UC-02">UC-02 UC-02: Review and publish from the web application</a></p>
+    </div>
+  </main>
+</div>
+<script src="../template/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,25 @@
+active: true
+derived: false
+header: |
+  NFR-05: Reliability and data integrity
+level: 1.1
+links:
+- BO-1: iN3TDFx0HTeuruXgv47X0qVtbHcKXlq5C0Q9DkQrnXE=
+- BO-2: TwFaS99o8U1yZan5UsF767_AZK4NvYUeFchEm6daaFs=
+- BREQ-03: jF8vc2xpP1VERT1d6r3Ce6MYzwh7Wifc0-hQ0CVSE20=
+- FR-15: 52f4UVLECyj2aRp9exHQNhbLZQACgS-bxJ-BEViY0ys=
+normative: true
+ref: publish.go
+reviewed: UJM-akHBsjWU2vVxz7DdNruWNRSoKoptjH3BdU3887A=
+text: |
+  Statement: Idempotent publication with zero duplicate external issues on retry; exactly-once metering; RPO at most 15 minutes; RTO at most 4 hours; no approved candidate lost.
+
+  Traces to: BREQ-03, BREQ-06 (not imported); BO-1, BO-2; FR-15
+
+  Source: Q-18, Q-20; D-07
+
+  Verification: failure injection, reconciliation, backup restore test
+
+  Implementation: triage/publish.go, database/migrations/0001_01_01_000006_create_issues_table.go
+
+  Label: NFR | Priority: Must | Slice: Partial (idempotent publication only)

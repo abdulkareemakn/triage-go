@@ -1,0 +1,19 @@
+active: true
+derived: false
+header: |
+  BO-4: Reduce manual triage effort
+level: 1.2
+links: []
+normative: true
+ref: ''
+reviewed: cfNLDSslQ1yRuFPR69Ap0GYLNX7gnb7g9eWiJyELUnY=
+text: |
+  Statement: Reduce the manual effort required to triage each team's incoming signals. Metric: engineer-hours per team per week spent on reading, rewriting, searching and routing. Baseline 6.5 hours. Target: at most 3.0 hours per team per week (a reduction of at least 50%); two quarters after pilot start.
+
+  Traces to: addresses BP-3; supported by PO-4, PO-5, PO-7
+
+  Source: A1 Table 5
+
+  Verification: self-reported plus calendar-assisted time entries (A1 Table 11)
+
+  Label: BO | Priority: Must | Slice: No

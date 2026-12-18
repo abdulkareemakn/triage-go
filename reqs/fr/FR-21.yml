@@ -1,0 +1,25 @@
+active: true
+derived: false
+header: |
+  FR-21: Audit log of every state transition
+level: 1.9
+links:
+- BREQ-05: wS-QMWWFvJ5MW9446apTfiOw7BTyWVfuUoFNMdsu5DU=
+- G-1: Ln5p2oE-oBY5HN1PRPvx2fVFBWBkshPAqZzP6bag3WU=
+- NFR-07: NuD_1cdZ_p6hfW3B0yMPV2ZzgJd17R_5rS6zFH6ybWo=
+- UC-02: zh8ly4e37o1HpfbhgqAMqZOipienlIbZ1yC8G_5SBKg=
+normative: true
+ref: audit.go
+reviewed: s54s4FF16iXMei9GnGhoczfWWwRt8QlFw3mnT7ppAr8=
+text: |
+  Statement: The system shall record create, edit, follow-up, approve, reject, publish, role, integration, and billing events with actor, timestamp, before/after state, and correlation ID, and shall make the log immutable and exportable.
+
+  Traces to: BREQ-05, G-1; UC-02, UC-03, UC-05; BR-04 (not imported); NFR-07
+
+  Source: Q-17; D-01
+
+  Verification: audit coverage test; immutable and exportable
+
+  Implementation: triage/audit.go, models/audit.go, database/migrations/0001_01_01_000007_create_audits_and_quarantines_tables.go, handlers/audits/audits.go, resources/js/pages/Audits/Index.tsx
+
+  Label: FR | Priority: Must | Slice: Partial (append-only log; no export)

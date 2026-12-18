@@ -1,0 +1,24 @@
+active: true
+derived: false
+header: |
+  FR-04: AI extraction with schema validation
+level: 1.2
+links:
+- BR-02: N1Z36F51lK_RGv5ylLfFXPIM_5DUx5Lp2ggGgs8x4D4=
+- BREQ-01: LX5Vyg0F0ahDVgaoLFHY4tKpZxPSypt5Wo4G8TUQlUc=
+- UC-01: pcSZv44Jo69Bx3KAahZ3zOr5xhHd3gkuphKL4SxR-Wo=
+normative: true
+ref: ai.go
+reviewed: ONZRjqzTMiEF5hoFVqR_q7AVxnphRO-OPkDTJfSv9D4=
+text: |
+  Statement: The system shall use the configured AI orchestration service to propose a candidate title, description, priority, evidence, confidence, suggested assignee, and labels or components where the target supports them, and shall validate every response against the candidate schema, quarantining invalid or incomplete output without creating a partial candidate.
+
+  Traces to: BREQ-01; UC-01; BR-02
+
+  Source: Q-08 to Q-10; D-01
+
+  Verification: golden-set extraction test; malformed output quarantined
+
+  Implementation: ai/ai.go, triage/ingest.go, models/quarantine.go, database/migrations/0001_01_01_000007_create_audits_and_quarantines_tables.go
+
+  Label: FR | Priority: Must | Slice: Yes

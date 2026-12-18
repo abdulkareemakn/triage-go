@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: |
+  NFR-01: Performance
+level: 1.0
+links:
+- BO-1: iN3TDFx0HTeuruXgv47X0qVtbHcKXlq5C0Q9DkQrnXE=
+- BREQ-02: Jg6fb5sBDHChcvw4XsXFHocXZtxHxr_IhL2XIWI2XLI=
+normative: true
+ref: ''
+reviewed: cIsW1pBvPVKEJy5sj4OyPlKZO3A_H6NOj5ppYbD8xmE=
+text: |
+  Statement: p95 candidate generation at most 2 minutes for a 60-minute transcript or 100 feedback items; p95 semantic search at most 3 seconds; p95 assistant response at most 5 seconds for a 2,000-token context; p95 read API at most 500 ms at 100 concurrent reviewers; p95 publish at most 5 seconds excluding provider outage.
+
+  Traces to: BREQ-02; BO-1
+
+  Source: Q-15; D-08
+
+  Verification: load test, synthetic query benchmark, production telemetry, publish timing
+
+  Label: NFR | Priority: Must | Slice: No

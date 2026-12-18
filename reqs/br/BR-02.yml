@@ -1,0 +1,25 @@
+active: true
+derived: false
+header: |
+  BR-02: Low confidence or a missing field requires follow-up
+level: 1.1
+links:
+- BO-5: Ez2otwl9nG24SD3Nmdqg-kzMp6MDAS6Hu_CbQzN7xkE=
+- BREQ-01: LX5Vyg0F0ahDVgaoLFHY4tKpZxPSypt5Wo4G8TUQlUc=
+normative: true
+ref: ingest.go
+reviewed: uFNo6kn6vIQbjBF1SSbegN-YvnbeKHV0OuQrGNaYV-8=
+text: |
+  Statement: If confidence is below the workspace threshold (default 0.70) or a required field is missing, the candidate is marked "Needs follow-up" and cannot be approved until the question is answered or a Publisher records an override reason.
+
+  Traces to: BREQ-01, BO-5; ES-09; enforced by FR-05, FR-10, FR-11; UC-01, UC-02
+
+  Rationale: A wrong ticket is more expensive than a delayed ticket.
+
+  Source: Q-11, Q-16
+
+  Verification: low-confidence fixture cannot be approved without answer or override
+
+  Implementation: triage/ingest.go, triage/review.go, models/candidate.go
+
+  Label: BR | Priority: Must | Slice: Yes

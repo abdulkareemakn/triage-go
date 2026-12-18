@@ -1,0 +1,22 @@
+active: true
+derived: false
+header: |
+  BREQ-01: Capture signals as reviewable, tracked work
+level: 1.0
+links:
+- BO-1: iN3TDFx0HTeuruXgv47X0qVtbHcKXlq5C0Q9DkQrnXE=
+normative: true
+ref: ingest.go
+reviewed: QcrF_3w_BJe8UlRLLZLq0BdeYyq6hYuDjQzwX34QS8M=
+text: |
+  Statement: Triage shall turn actionable meeting decisions, user feedback, and production errors into reviewable, tracked work.
+
+  Traces to: BO-1 (proposed); ES-01; FR-01, FR-04, FR-05
+
+  Source: Q-01, Q-03; D-01
+
+  Verification: end-to-end signal to candidate to published issue
+
+  Implementation: triage/ingest.go, handlers/signals/signals.go, fixtures/*.md, resources/js/pages/Candidates/*
+
+  Label: BREQ | Priority: Must | Slice: Yes

@@ -1,0 +1,23 @@
+active: true
+derived: false
+header: |
+  BREQ-05: Human approval boundary and audit record
+level: 1.4
+links:
+- BO-5: Ez2otwl9nG24SD3Nmdqg-kzMp6MDAS6Hu_CbQzN7xkE=
+- G-1: Ln5p2oE-oBY5HN1PRPvx2fVFBWBkshPAqZzP6bag3WU=
+normative: true
+ref: review.go
+reviewed: 31kAjh2wj2r4AQRkx7PfPVGwfe6GKrwxU1xkyoZR6yw=
+text: |
+  Statement: Triage shall provide a human approval boundary and an auditable record of who proposed, edited, approved, and published each ticket.
+
+  Traces to: BO-5, G-1; ES-04; BR-01, FR-21, NFR-07 (BR-04 not imported)
+
+  Source: Q-16, Q-17; D-01
+
+  Verification: audit coverage test; publish-without-approval rejected
+
+  Implementation: triage/review.go, triage/audit.go, resources/js/pages/Candidates/Show.tsx, resources/js/pages/Audits/Index.tsx
+
+  Label: BREQ | Priority: Must | Slice: Yes

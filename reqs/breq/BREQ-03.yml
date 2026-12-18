@@ -1,0 +1,20 @@
+active: true
+derived: false
+header: |
+  BREQ-03: Reduce duplicates without false merges
+level: 1.2
+links:
+- BO-2: TwFaS99o8U1yZan5UsF767_AZK4NvYUeFchEm6daaFs=
+normative: true
+ref: ''
+reviewed: wPpjYJf4_VfpBfP5zSTu2VlgL_4QOIwGAz9SLkKGCvg=
+text: |
+  Statement: Triage shall reduce duplicate or overlapping tickets to at most 8% of newly published tickets within two quarters, without a false-merge rate above 10%.
+
+  Traces to: BO-2; ES-02; BR-03, FR-06
+
+  Source: Q-05, Q-12
+
+  Verification: weekly reviewer-confirmed duplicate sample
+
+  Label: BREQ | Priority: Must | Slice: No

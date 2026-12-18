@@ -1,0 +1,13 @@
+diff --git a/reqs/br/BR-02.yml b/reqs/br/BR-02.yml
+index 8ecff4d..cf6b202 100644
+--- a/reqs/br/BR-02.yml
++++ b/reqs/br/BR-02.yml
+@@ -10,7 +10,7 @@ normative: true
+ ref: ingest.go
+ reviewed: uFNo6kn6vIQbjBF1SSbegN-YvnbeKHV0OuQrGNaYV-8=
+ text: |
+-  Statement: If confidence is below the workspace threshold (default 0.70) or a required field is missing, the candidate is marked "Needs follow-up" and cannot be approved until the question is answered or a Publisher records an override reason.
++  Statement: If confidence is below the workspace threshold (default 0.80) or a required field is missing, the candidate is marked "Needs follow-up" and cannot be approved until the question is answered or a Publisher records an override reason.
+ 
+   Traces to: BREQ-01, BO-5; ES-09; enforced by FR-05, FR-10, FR-11; UC-01, UC-02
+ 

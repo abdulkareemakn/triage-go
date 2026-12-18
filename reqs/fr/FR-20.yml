@@ -1,0 +1,22 @@
+active: true
+derived: false
+header: |
+  FR-20: Roles and workspace-scoped permissions
+level: 1.8
+links:
+- BREQ-05: wS-QMWWFvJ5MW9446apTfiOw7BTyWVfuUoFNMdsu5DU=
+normative: true
+ref: user.go
+reviewed: bx4Zj3u0EZ4rVfP63R70X0cvV1fQAtayfgQCrRH9raM=
+text: |
+  Statement: The system shall create workspaces, invite members, assign Owner, Admin, Publisher, Reviewer, and Viewer roles, support membership in multiple workspaces, enforce permissions on every action, and scope every API request, query, search, and AI retrieval to the authenticated workspace.
+
+  Traces to: BREQ-05; UC-05 (not imported); BR-04 (not imported)
+
+  Source: Q-16, Q-17; D-01
+
+  Verification: role matrix test; last-Owner protection; cross-tenant isolation
+
+  Implementation: models/user.go, database/migrations/0001_01_01_000003_add_role_to_users_table.go, database/seeders/seeders.go, handlers/roles/roles.go, bootstrap/app.go
+
+  Label: FR | Priority: Must | Slice: Partial (two roles, Reviewer and Publisher, one workspace)

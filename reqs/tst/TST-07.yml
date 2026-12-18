@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: |
+  TST-07: TestEveryStateChangeWritesAnAuditRecord
+level: 1.6
+links:
+- BREQ-05: wS-QMWWFvJ5MW9446apTfiOw7BTyWVfuUoFNMdsu5DU=
+- FR-21: skD2aTQFAqKAdiYirBGgshVQKALaJsXguIt2kxks8wU=
+- NFR-07: NuD_1cdZ_p6hfW3B0yMPV2ZzgJd17R_5rS6zFH6ybWo=
+- UC-02: zh8ly4e37o1HpfbhgqAMqZOipienlIbZ1yC8G_5SBKg=
+normative: true
+ref: triage_test.go
+reviewed: b2ekkFAZYXZoVTfGa8FGkaJnT9KjmjdSy5meMk-KVqY=
+text: |
+  Test: TestEveryStateChangeWritesAnAuditRecord
+
+  Verifies the requirements listed in TRACEABILITY.md for this test (see links).
