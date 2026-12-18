@@ -35,3 +35,8 @@
 - Ran `doorstop review BR-02` (`review.txt`), then `doorstop clear all` (`clear.txt`), then clean `doorstop` (`cleared.txt`).
 - Captured 09-diff.png, 09-suspect.png, 09-cleared.png with Boron (tokyo-night theme, slate backdrop, 110 columns).
 - Discarded the branch (`git checkout docs/doorstop`, `git branch -D demo/br-02-change`, hard reset of Doorstop stamp changes on the docs branch). Verified `reqs/br/BR-02.yml` on `docs/doorstop` still says `default 0.70` and `doorstop` is clean.
+
+## Phase 6 — Publish
+
+- Ran `doorstop publish all docs/public` (output in `docs/doorstop/publish.txt`). Published HTML is at `docs/public/index.html`, with `docs/public/documents/*.html`, `docs/public/traceability.html` and `docs/public/traceability.csv`.
+- Note: with the flat `BO`-root document tree, Doorstop's tree-following traceability matrix lists the `BO` column chains only; the full traceability view is the link graph in the item pages and the table on slide 7.

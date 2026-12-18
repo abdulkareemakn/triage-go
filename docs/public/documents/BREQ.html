@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head><title>doc-BREQ</title>
+  <meta charset="utf-8" />
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <link rel="stylesheet" href="../template/bootstrap.min.css" />
+  <link rel="stylesheet" href="../template/general.css" />
+  <link type="text/css" rel="stylesheet" href="../template/doorstop.css" />
+  <!-- Load MathJax 3 from the template directory -->
+  <script src="../template/tex-mml-chtml.js" id="MathJax-script" async></script>
+  <!-- MathJax 3 Configuration -->
+  <script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+  </script>
+</head>
+<body>
+
+  <header class="navbar navbar-expand-lg navbar-dark bd-navbar sticky-top text-bg-secondary">
+  <nav class="container-xxl bd-gutter flex-wrap flex-lg-nowrap" aria-label="Document attributes">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Documents</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../traceability.html">Traceability</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contents
+            </a>
+            <ul class="dropdown-menu" style="max-height: 70vh; overflow-y: auto;">
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#toc"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="toc">Table of Contents</a>
+                </li>
+                    <ul>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BREQ-01"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BREQ-01">1.0 BREQ-01: Capture signals as reviewable, tracked work (BREQ-01)</a>
+                </li>
+                    <ul>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BREQ-02"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BREQ-02">1.1 BREQ-02: Halve manual triage effort (BREQ-02)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BREQ-03"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BREQ-03">1.2 BREQ-03: Reduce duplicates without false merges (BREQ-03)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BREQ-04"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BREQ-04">1.3 BREQ-04: Publish into the existing tracker (BREQ-04)</a>
+                </li>
+                <li>
+                  <a class="dropdown-item text-truncate"
+                    href="#BREQ-05"
+                    data-bs-toggle="tooltip"
+                    data-bs-placement="left"
+                    title="BREQ-05">1.4 BREQ-05: Human approval boundary and audit record (BREQ-05)</a>
+                </li>
+                </ul>
+                </ul>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <!-- Insert logotype. -->
+            <img src="../template/logo-black-white.png" alt="Doorstop" height="128"
+              class="d-inline-block align-text-top">
+          </div>
+        </div>
+        <div class="col-6 align-self-center">
+          <div class="bd-lead text-nowrap text-center">
+            <span class="text-monospace"><strong>doc-BREQ</strong></span>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">Ref</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+        <div class="col-2">
+          <div class="bd-lead text-nowrap">
+            <span class="text-muted">By</span>
+            <p><span class="text-monospace">-</span></p>
+            <span class="text-muted">Issue</span>
+            <p><span class="text-monospace">-</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </nav>
+</header>
+<div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+  <main class="bd-main order-1">
+    <div class="bd-intro ps-lg-4">
+      <H1><p>Test document for development of <em>Doorstop</em></p></H1>
+      <h1 id="BREQ-01">1.0 BREQ-01: Capture signals as reviewable, tracked work <small>(BREQ-01)</small></h1>
+<p>Statement: Triage shall turn actionable meeting decisions, user feedback, and production errors into reviewable, tracked work.</p>
+<p>Traces to: BO-1 (proposed); ES-01; FR-01, FR-04, FR-05</p>
+<p>Source: Q-01, Q-03; D-01</p>
+<p>Verification: end-to-end signal to candidate to published issue</p>
+<p>Implementation: triage/ingest.go, handlers/signals/signals.go, fixtures/<em>.md, resources/js/pages/Candidates/</em></p>
+<p>Label: BREQ | Priority: Must | Slice: Yes</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 15)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BO.html#BO-1">BO-1 BO-1: Reduce signal-to-published-ticket cycle time</a></p>
+<h2 id="BREQ-02">1.1 BREQ-02: Halve manual triage effort <small>(BREQ-02)</small></h2>
+<p>Statement: Triage shall reduce manual triage effort by at least 50% (from 6.5 to at most 3.0 engineer-hours per team per week) within two quarters.</p>
+<p>Traces to: BO-4; ES-02; NFR-01, NFR-03, NFR-06</p>
+<p>Source: Q-02, Q-04</p>
+<p>Verification: pilot time-entry sample</p>
+<p>Label: BREQ | Priority: Must | Slice: No</p>
+<p><em>Parent links:</em> <a href="BO.html#BO-4">BO-4 BO-4: Reduce manual triage effort</a></p>
+<h2 id="BREQ-03">1.2 BREQ-03: Reduce duplicates without false merges <small>(BREQ-03)</small></h2>
+<p>Statement: Triage shall reduce duplicate or overlapping tickets to at most 8% of newly published tickets within two quarters, without a false-merge rate above 10%.</p>
+<p>Traces to: BO-2; ES-02; BR-03, FR-06</p>
+<p>Source: Q-05, Q-12</p>
+<p>Verification: weekly reviewer-confirmed duplicate sample</p>
+<p>Label: BREQ | Priority: Must | Slice: No</p>
+<p><em>Parent links:</em> <a href="BO.html#BO-2">BO-2 BO-2: Reduce duplicate and overlapping tickets</a></p>
+<h2 id="BREQ-04">1.3 BREQ-04: Publish into the existing tracker <small>(BREQ-04)</small></h2>
+<p>Statement: Triage shall publish approved work into the customer's existing GitHub Issues or Jira rather than replacing the tracker.</p>
+<p>Traces to: BO-1 (proposed), addresses BP-5; ES-03, ES-12; FR-15 (FR-13, FR-14, FR-16 not imported)</p>
+<p>Source: Q-18, Q-20; D-01</p>
+<p>Verification: issue created in the external tracker with stored link</p>
+<p>Implementation: github/github.go, triage/publish.go, models/issue.go, database/migrations/0001_01_01_000006_create_issues_table.go</p>
+<p>Label: BREQ | Priority: Must | Slice: Partial (GitHub only)</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 16)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BO.html#BO-1">BO-1 BO-1: Reduce signal-to-published-ticket cycle time</a></p>
+<h2 id="BREQ-05">1.4 BREQ-05: Human approval boundary and audit record <small>(BREQ-05)</small></h2>
+<p>Statement: Triage shall provide a human approval boundary and an auditable record of who proposed, edited, approved, and published each ticket.</p>
+<p>Traces to: BO-5, G-1; ES-04; BR-01, FR-21, NFR-07 (BR-04 not imported)</p>
+<p>Source: Q-16, Q-17; D-01</p>
+<p>Verification: audit coverage test; publish-without-approval rejected</p>
+<p>Implementation: triage/review.go, triage/audit.go, resources/js/pages/Candidates/Show.tsx, resources/js/pages/Audits/Index.tsx</p>
+<p>Label: BREQ | Priority: Must | Slice: Yes</p>
+<blockquote>
+<p><code>TRACEABILITY.md</code> (line 17)</p>
+</blockquote>
+<p><em>Parent links:</em> <a href="BO.html#BO-5">BO-5 BO-5: Earn reviewer trust</a>, <a href="G.html#G-1">G-1 G-1: No ticket is published without explicit human approval</a></p>
+    </div>
+  </main>
+</div>
+<script src="../template/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
