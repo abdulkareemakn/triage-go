@@ -26,3 +26,12 @@
 - After the ref fix, validation reported unreviewed changes and suspect links (`docs/doorstop/after-ref-fix.txt`); fixed with `doorstop review all` and `doorstop clear all`. `docs/doorstop/validate.txt` is clean (exit 0, no warnings).
 - `doorstop --strict-child-check` (`docs/doorstop/strict.txt`) reports 19 warnings, all on `BO-1`, `BO-2`, `BO-4`, `BO-5` (missing links from various child documents). All four are marked **Slice: No**; left as the honest specified-not-built gaps per the tree design.
 - Noted Doorstop 3.2 issues: `ref` cannot hold multiple files; nested-tree strict check has a `_get_prefix_of_children` lookup bug (avoided by the flat tree in `reqs/TREE.md`).
+
+## Phase 5 — BR-02 change demo
+
+- Created throwaway branch `demo/br-02-change` from `docs/doorstop`.
+- Changed `reqs/br/BR-02.yml` threshold text from `0.70` to `0.80` (business rule BR-02, not BREQ-02).
+- `git diff` saved in `docs/doorstop/br02/diff.txt`; `doorstop` output saved in `docs/doorstop/br02/suspect.txt` showed 7 suspect links: FR-04, FR-05, FR-10, FR-11, TST-03, UC-01, UC-02; plus BR-02 unreviewed changes.
+- Ran `doorstop review BR-02` (`review.txt`), then `doorstop clear all` (`clear.txt`), then clean `doorstop` (`cleared.txt`).
+- Captured 09-diff.png, 09-suspect.png, 09-cleared.png with Boron (tokyo-night theme, slate backdrop, 110 columns).
+- Discarded the branch (`git checkout docs/doorstop`, `git branch -D demo/br-02-change`, hard reset of Doorstop stamp changes on the docs branch). Verified `reqs/br/BR-02.yml` on `docs/doorstop` still says `default 0.70` and `doorstop` is clean.

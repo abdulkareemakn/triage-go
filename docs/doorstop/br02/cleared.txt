@@ -1,0 +1,22 @@
+building tree...
+loading documents...
+validating items...
+
+BO
+│   
+├── FR
+│   
+├── NFR
+│   
+├── UREQ
+│   
+├── G
+│   
+├── TST
+│   
+├── BR
+│   
+├── UC
+│   
+└── BREQ
+
