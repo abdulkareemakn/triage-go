@@ -2,33 +2,27 @@
 marp: true
 theme: default
 paginate: true
-footer: "Triage requirements in Doorstop"
+footer: "Doorstop · requirements management"
 title: Managing Requirements in Doorstop
 author: Ahmad Ali, Abdul Kareem, Ahmad Faisal
 style: |
   @font-face {
-    font-family: "Noto Serif";
-    src: url("fonts/NotoSerif-Regular.ttf") format("truetype");
+    font-family: "GeistMono";
+    src: url("fonts/GeistMono-Regular.ttf") format("truetype");
     font-weight: 400;
     font-style: normal;
   }
   @font-face {
-    font-family: "Noto Serif";
-    src: url("fonts/NotoSerif-Bold.ttf") format("truetype");
-    font-weight: 700;
+    font-family: "GeistMono";
+    src: url("fonts/GeistMono-Medium.ttf") format("truetype");
+    font-weight: 500;
     font-style: normal;
   }
   @font-face {
-    font-family: "Noto Serif";
-    src: url("fonts/NotoSerif-Italic.ttf") format("truetype");
-    font-weight: 400;
-    font-style: italic;
-  }
-  @font-face {
-    font-family: "Noto Serif";
-    src: url("fonts/NotoSerif-BoldItalic.ttf") format("truetype");
+    font-family: "GeistMono";
+    src: url("fonts/GeistMono-Bold.ttf") format("truetype");
     font-weight: 700;
-    font-style: italic;
+    font-style: normal;
   }
   section {
     font-family: "Allo", "Allo Variable", "Segoe UI", Arial, sans-serif;
@@ -38,10 +32,13 @@ style: |
     padding: 52px 64px 64px 64px;
   }
   h1 {
-    font-family: "Noto Serif", Georgia, serif;
+    font-family: "Allo", "Allo Variable", "Segoe UI", Arial, sans-serif;
     color: #0F172A;
     font-size: 1.55em;
     margin-bottom: 0.5em;
+  }
+  section code, section pre, section kbd, section samp {
+    font-family: "GeistMono", "Geist Mono", ui-monospace, monospace;
   }
   strong {
     color: #0F172A;
@@ -80,50 +77,57 @@ style: |
     max-width: 1100px;
     margin: 0 auto 0.35em auto;
   }
-  section.title p { margin: 0.25em 0; }
-  section.title p:first-of-type {
+  section.title p { margin: 0.22em 0; }
+  section.title p:nth-of-type(1) {
     color: #AFCBFF;
     font-size: 0.82em;
     letter-spacing: 0.04em;
-    margin-bottom: 0.9em;
+    margin-bottom: 0.5em;
+  }
+  section.title p:nth-of-type(2) {
+    color: #E2E8F0;
+    font-size: 0.72em;
+  }
+  section.title p:nth-of-type(3) {
+    color: #AFCBFF;
+    font-size: 0.58em;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin: 1.45em 0 0.65em 0;
   }
   section.title ul {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 14px;
+    gap: 16px;
     list-style: none;
     padding: 0;
-    margin: 1.15em auto 1.1em auto;
+    margin: 0 auto;
     width: 100%;
-    max-width: 900px;
-    font-size: 0.74em;
+    max-width: 960px;
+    font-size: 0.78em;
   }
   section.title li {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 3px;
-    padding: 13px 12px;
-    border-radius: 12px;
-    background: rgba(175,203,255,0.08);
+    gap: 5px;
+    padding: 17px 14px 15px;
+    border: 1px solid rgba(175,203,255,0.18);
+    border-radius: 14px;
+    background: linear-gradient(180deg, rgba(175,203,255,0.10), rgba(175,203,255,0.045));
   }
   section.title strong { color: #FFFFFF; background: transparent; padding: 0; }
-  section.title li strong { font-weight: 600; }
+  section.title li strong { font-weight: 600; font-size: 1.05em; }
   section.title em {
     color: #AFCBFF;
     display: block;
-    font-size: 0.76em;
+    font-size: 0.72em;
     font-style: normal;
-    letter-spacing: 0.07em;
+    letter-spacing: 0.08em;
     margin-left: 0;
   }
   section.title p strong { color: #AFCBFF; }
-  section.title p:last-of-type {
-    color: #94A3B8;
-    font-size: 0.68em;
-    letter-spacing: 0.02em;
-    margin-top: 0.65em;
-  }
   section.thanks { background: #0F172A; color: #E2E8F0; justify-content: center; text-align: center; }
   section.thanks h1 { color: #FFFFFF; font-size: 2.3em; }
   section.thanks strong { color: #0F172A; background: #AFCBFF; padding: 2px 10px; }
@@ -141,6 +145,10 @@ style: |
 
 Software Requirement Engineering
 
+**Course Instructor:** Ms. Maham Saleem
+
+Group Members
+
 - **Ahmad Ali**  
   *FA24-BSE-012*
 - **Abdul Kareem**  
@@ -148,23 +156,25 @@ Software Requirement Engineering
 - **Ahmad Faisal**  
   *FA24-BSE-126*
 
-**Course Instructor:** Ms. Maham Saleem
-
-COMSATS University Islamabad, Lahore Campus
-
 <!--
 Introduce the group and the project: manage a project's requirements in Doorstop and show how the tool helped. Our tool is Doorstop and our project is Triage.
 
-Check before presenting: confirm the group members, course instructor and campus listed here are correct and that the ones listed are presenting.
+Check before presenting: confirm the group members and course instructor listed here are correct and that the ones listed are presenting.
 -->
 
 ---
 
-# Triage and its objectives
+<!-- _class: compact -->
 
-Triage turns meeting notes, user feedback and Sentry errors into reviewable ticket candidates, then publishes approved ones to GitHub Issues.
+# Triage: the project behind the requirements
+
+Triage turns notes, feedback and Sentry errors into reviewable tickets, then publishes the approved ones.
 
 **AI proposes. A human approves.**
+
+- Intake and generation: notes become signals, and an AI step drafts candidate tickets
+- Review: a human approves, rejects with a reason, or asks a follow-up question
+- Publish and audit: only approved candidates become GitHub issues, and every action is logged
 
 | Objective | Measure |
 |---|---|
@@ -174,7 +184,9 @@ Triage turns meeting notes, user feedback and Sentry errors into reviewable tick
 | **G-1** Guardrail | No ticket is published without explicit human approval |
 
 <!--
-Triage turns scattered signals into reviewable ticket candidates. The rule behind everything: the AI proposes, a human approves.
+Triage is the project whose requirements we manage, and it is also the source of every example in this talk. It turns scattered signals, such as meeting notes, user feedback and Sentry errors, into reviewable ticket candidates, and publishes only the ones a human approved.
+
+Walk the flow: intake, generation, human review, publish, audit. The rule behind everything: the AI proposes, a human approves.
 
 Four things matter for the rest of the talk: cycle time (BO-1), triage effort (BO-4), reviewer trust (BO-5) and the guardrail G-1, which no objective may trade away. The baselines are provisional values from the Assignment 1 discovery sample.
 
@@ -183,19 +195,73 @@ Check before presenting: confirm the four baselines match requirements.md; note 
 
 ---
 
-# Setup in Doorstop
+# Why we chose Doorstop
 
-- **One repository.** `reqs/` holds 9 Doorstop documents and 30 items as YAML files.
-- **Original IDs.** `BO-1`, `G-1`, `BREQ-01`, `FR-10`: exact IDs from `requirements.md` via `doorstop create` and `add`.
-- **Links and text.** 96 links follow each item's `Traces to`; every text keeps Statement, Source, Verification and Slice.
-- **One reference.** `ref` holds the first implementing file; the full file list stays in the item text under `Implementation:`.
+We needed requirements management that fits a repository-first, reviewable workflow.
+
+- **Requirements live alongside code.** `reqs/` is versioned with the application and reviewed in the same Git workflow.
+- **Accessible to humans and agents.** Plain YAML and Markdown, a CLI and generated HTML.
+- **Free and open source.** No licence cost and no vendor lock-in.
+- **Traceability built in.** Items link to their parents, and edits flag suspect links for review.
+- **Lightweight and scriptable.** A small CLI over text files: no server or database to maintain.
 
 <!--
-Doorstop stores each requirement as a YAML item. We created one document per type and kept the original IDs. Links follow the Traces to lines, from the lower-level item to the item it traces to, so there are no cycles. Reverse references stay as text.
+Before showing how the tree is built, explain why we chose Doorstop. We wanted requirements in the same repository as the code, so they are versioned and reviewed with the work they describe. Plain YAML and Markdown are easy for teammates to read and also easy for scripts and AI agents to inspect or update. Doorstop is free and open source, with no licence cost or lock-in. Its built-in links and suspect-link checks give us traceability, and it is a small CLI over text files with no server or database.
 
-Doorstop's ref field accepts one external reference, so the ref is the first implementing file from TRACEABILITY.md and the full list is kept in the item text.
+Check before presenting: confirm the installed Doorstop package is open source and that reqs/ contains the linked YAML items shown on the next slides.
+-->
 
-Check before presenting: open reqs/TREE.md and confirm the tree, IDs, link direction and ref decision are as shown.
+---
+
+<!-- _class: compact -->
+
+# Setup in Doorstop
+
+We created the documents under `reqs/` and managed items from the command line.
+
+| Step | Command |
+|---|---|
+| Create root document | `doorstop create -s - -d 1 BO reqs/bo` |
+| Create child document | `doorstop create -s - -d 2 -p BO FR reqs/fr` |
+| Add an item | `doorstop add FR -n 10` |
+| Link to parent | `doorstop link FR-10 BR-02` |
+| Edit text | `doorstop edit FR-10` |
+| Validate | `doorstop` |
+
+`-s -` sets hyphenated IDs; `-d` sets ID digits; `-p BO` sets the parent document. Items are YAML files in Git, so they can also be edited directly.
+
+<!--
+Doorstop needs no server or database: a project is just directories of YAML files inside our Git repository. We created a root document, BO, with one-digit IDs, then created one child document per requirement type, such as FR for functional requirements, with two-digit IDs and BO as its parent. Prefixing options with -s - gives us hyphenated IDs such as FR-10 instead of FR10.
+
+With the documents in place, doorstop add creates an item file such as reqs/fr/FR-10.yml. We link items bottom-up with doorstop link: the child comes first, then the parent it derives from, so FR-10 links to BR-02. Edits go through doorstop edit, or directly to the YAML file, and are committed to Git like code. Running doorstop validates the tree, links and review state; later we publish with doorstop publish all docs/public.
+
+Check before presenting: run doorstop from the repository root and confirm it validates cleanly; be ready to open an item YAML file to show what doorstop add creates.
+-->
+
+---
+
+<!-- _class: compact -->
+
+# Doorstop's toolkit
+
+| Area | What it gives us |
+|---|---|
+| Documents | Prefixes, parent documents, ID digits, YAML or Markdown items |
+| Items | Header, text, level, `ref`, and flags such as active, normative, derived |
+| Links | Directed parent links with content fingerprints |
+| Change control | Edited items become unreviewed; their incoming links become suspect |
+| Validation | Line, level and reference checks, review state, `-Z` strict child check |
+| Output | `publish` to text, Markdown, LaTeX or HTML; `export` to YAML, CSV, TSV, XLSX |
+| Interfaces | CLI, `doorstop-server` web UI with a REST API, `doorstop-gui` desktop app |
+
+`doorstop import` brings YAML, CSV or XLSX documents back in, so requirements can move between Doorstop and other tools.
+
+<!--
+This is the feature tour of Doorstop itself. Documents are the containers: each has a prefix, an optional parent and a number of ID digits, and items can be YAML or Markdown. Items carry a header, free text, an outline level, an external reference and flags such as active, normative and derived.
+
+Links are directed from child to parent, and Doorstop stores a fingerprint of the linked content with each link. That is what powers change control: edit an item and it becomes unreviewed, while every link pointing at it becomes suspect until a reviewer clears it. Validation checks levels, references, review state and child links; the -Z flag tightens it to require reverse links from every child document. Output is flexible: publish to text, Markdown, LaTeX or a full HTML site, and export to YAML, CSV, TSV or XLSX. The same data is available through the CLI, the web UI served by doorstop-server, and the Tk desktop GUI.
+
+Check before presenting: confirm the installed Doorstop version still ships doorstop-server and doorstop-gui; open the published HTML as the example of publish output.
 -->
 
 ---
