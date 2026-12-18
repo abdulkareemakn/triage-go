@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: |
+  TST-08: TestFixturesLandInTheExpectedReviewState
+level: 1.7
+links:
+- BREQ-01: LX5Vyg0F0ahDVgaoLFHY4tKpZxPSypt5Wo4G8TUQlUc=
+- FR-05: Jnki3jiARnyPfN59iZkzI2U0O9bZleDWwWY4UP0_K5I=
+- UC-01: pcSZv44Jo69Bx3KAahZ3zOr5xhHd3gkuphKL4SxR-Wo=
+normative: true
+ref: triage_test.go
+reviewed: DGSKdG9fQFSoyEh-QBTqnVN84IPHQs3zowNgf0YmuAM=
+text: |
+  Test: TestFixturesLandInTheExpectedReviewState
+
+  Verifies the requirements listed in TRACEABILITY.md for this test (see links).

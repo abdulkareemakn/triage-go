@@ -1,0 +1,27 @@
+active: true
+derived: false
+header: |
+  UC-02: Review and publish from the web application
+level: 1.1
+links:
+- BR-01: 3LsY8Tt4pAzJpQ4pAjQOIBziJ25aBKpOJNLnOJZXwiY=
+- BR-02: N1Z36F51lK_RGv5ylLfFXPIM_5DUx5Lp2ggGgs8x4D4=
+- BR-03: oeVvnSS7VSoGqwturfMO9sHuU0A54DBsqcQaDWoeY6Q=
+- BREQ-04: e9Ae7aBHDn1SDShSnKlBhbKsgI1OB_BKNmxuIzy0LJY=
+- BREQ-05: wS-QMWWFvJ5MW9446apTfiOw7BTyWVfuUoFNMdsu5DU=
+- UREQ-01: M1JUtAl0DFWRJVnxHvP65ImNU8O8Mctu1yJPMjD_nlg=
+normative: true
+ref: candidates.go
+reviewed: t0R7_ZTfVYKbEVHKw5RJCQnxRkqMWnFcUyHz1QbsrzU=
+text: |
+  Statement: Actor: a reviewer or Publisher wants to decide on a candidate and publish it in under three minutes. Main success: open the queue; inspect the evidence and related items; edit fields; approve or reject; publish idempotently; store the external link; meter the ticket once; write the audit record. Exceptions: rejection requires a reason; a missing field blocks publication with a field-level error; a P1 needs confirmation and a note; a duplicate needs link, merge, close, or publish-with-reason; a provider retry must not create a second issue.
+
+  Traces to: BREQ-04, BREQ-05, UREQ-01; FR-07 to FR-16; BR-01 to BR-05
+
+  Source: A2 Table 19
+
+  Verification: publish test; role matrix test
+
+  Implementation: handlers/candidates/candidates.go, handlers/candidates/review.go, handlers/candidates/publish.go, triage/review.go, triage/publish.go, resources/js/pages/Candidates/*
+
+  Label: UC | Priority: Must | Slice: Partial (no queue filters, no duplicate handling)

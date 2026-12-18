@@ -1,0 +1,22 @@
+active: true
+derived: false
+header: |
+  BREQ-04: Publish into the existing tracker
+level: 1.3
+links:
+- BO-1: iN3TDFx0HTeuruXgv47X0qVtbHcKXlq5C0Q9DkQrnXE=
+normative: true
+ref: github.go
+reviewed: syYrjlz8vt2nt5wX8oaMFvDMZXVesyJSguCwUhnum1A=
+text: |
+  Statement: Triage shall publish approved work into the customer's existing GitHub Issues or Jira rather than replacing the tracker.
+
+  Traces to: BO-1 (proposed), addresses BP-5; ES-03, ES-12; FR-15 (FR-13, FR-14, FR-16 not imported)
+
+  Source: Q-18, Q-20; D-01
+
+  Verification: issue created in the external tracker with stored link
+
+  Implementation: github/github.go, triage/publish.go, models/issue.go, database/migrations/0001_01_01_000006_create_issues_table.go
+
+  Label: BREQ | Priority: Must | Slice: Partial (GitHub only)

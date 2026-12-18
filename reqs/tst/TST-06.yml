@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: |
+  TST-06: TestInvalidModelOutputIsQuarantinedWithNoCandidate
+level: 1.5
+links:
+- FR-04: fByRY0u9IdplztV5625fnVMWd3DF5QFlWWvatE4mH0Y=
+- UC-01: pcSZv44Jo69Bx3KAahZ3zOr5xhHd3gkuphKL4SxR-Wo=
+normative: true
+ref: triage_test.go
+reviewed: W2F2ReilMJen-a8CPjMnb5IMNaPn9VdZ_Iwz4aFYLmk=
+text: |
+  Test: TestInvalidModelOutputIsQuarantinedWithNoCandidate
+
+  Verifies the requirements listed in TRACEABILITY.md for this test (see links).

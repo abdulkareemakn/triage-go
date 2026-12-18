@@ -1,0 +1,27 @@
+active: true
+derived: false
+header: |
+  FR-10: Approve requires Publisher; reject requires a reason
+level: 1.5
+links:
+- BR-01: 3LsY8Tt4pAzJpQ4pAjQOIBziJ25aBKpOJNLnOJZXwiY=
+- BR-02: N1Z36F51lK_RGv5ylLfFXPIM_5DUx5Lp2ggGgs8x4D4=
+- BR-03: oeVvnSS7VSoGqwturfMO9sHuU0A54DBsqcQaDWoeY6Q=
+- BREQ-05: wS-QMWWFvJ5MW9446apTfiOw7BTyWVfuUoFNMdsu5DU=
+- G-1: Ln5p2oE-oBY5HN1PRPvx2fVFBWBkshPAqZzP6bag3WU=
+- UC-02: zh8ly4e37o1HpfbhgqAMqZOipienlIbZ1yC8G_5SBKg=
+normative: true
+ref: review.go
+reviewed: 0D-HQFBTV117_JhU08t492ZuFeBZua9OfPU_AKDQHbo=
+text: |
+  Statement: The system shall allow a Publisher to approve and a Reviewer to reject a candidate; rejection shall require a reason, and approval shall re-check role, follow-up state, duplicate decision, and, for a P1, require a confirmation and a written note.
+
+  Traces to: BREQ-05, G-1; UC-02, UC-03; BR-01, BR-02, BR-03
+
+  Source: Q-16; D-01
+
+  Verification: role matrix test; rejection requires a reason; P1 note required
+
+  Implementation: triage/review.go, handlers/candidates/review.go
+
+  Label: FR | Priority: Must | Slice: Yes

@@ -1,0 +1,20 @@
+active: true
+derived: false
+header: |
+  BREQ-02: Halve manual triage effort
+level: 1.1
+links:
+- BO-4: cfNLDSslQ1yRuFPR69Ap0GYLNX7gnb7g9eWiJyELUnY=
+normative: true
+ref: ''
+reviewed: kDWR22pdcpW_dSKe0T5RiGL4Fq8WcObKAX_A-HxvKYE=
+text: |
+  Statement: Triage shall reduce manual triage effort by at least 50% (from 6.5 to at most 3.0 engineer-hours per team per week) within two quarters.
+
+  Traces to: BO-4; ES-02; NFR-01, NFR-03, NFR-06
+
+  Source: Q-02, Q-04
+
+  Verification: pilot time-entry sample
+
+  Label: BREQ | Priority: Must | Slice: No

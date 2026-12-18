@@ -1,0 +1,19 @@
+active: true
+derived: false
+header: |
+  BO-2: Reduce duplicate and overlapping tickets
+level: 1.1
+links: []
+normative: true
+ref: ''
+reviewed: TwFaS99o8U1yZan5UsF767_AZK4NvYUeFchEm6daaFs=
+text: |
+  Statement: Reduce duplicate and overlapping tickets created from the same root cause. Metric: duplicate/overlap rate among newly published tickets, confirmed by a reviewer. Baseline 18%. Target: at most 8%; false-merge rate at most 10%; two quarters after pilot start.
+
+  Traces to: addresses BP-2; supported by PO-3, PO-6
+
+  Source: A1 Table 5
+
+  Verification: weekly reviewer-confirmed sample
+
+  Label: BO | Priority: Must | Slice: No

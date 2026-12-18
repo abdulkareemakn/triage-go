@@ -1,0 +1,23 @@
+active: true
+derived: false
+header: |
+  UC-01: Ingest a signal and create a candidate
+level: 1.0
+links:
+- BR-02: N1Z36F51lK_RGv5ylLfFXPIM_5DUx5Lp2ggGgs8x4D4=
+- BREQ-01: LX5Vyg0F0ahDVgaoLFHY4tKpZxPSypt5Wo4G8TUQlUc=
+normative: true
+ref: signals.go
+reviewed: KYLKWrJJZ9kXwPBgEl05kwYnvZHHWEvBYmsy2PE_zho=
+text: |
+  Statement: Actor: a source owner wants a signal turned into a reviewable candidate without retyping it. Main success: upload or push the signal; verify its source; normalise it; generate a title, description, priority, evidence, and confidence; find related work; place the candidate in the queue or in follow-up. Exceptions: a duplicate webhook is ignored; malformed model output is quarantined; low confidence opens a follow-up; a non-actionable item is logged at the source; an unsupported file returns a clear error.
+
+  Traces to: BREQ-01; FR-01 to FR-06; BR-02 (BR-04 not imported)
+
+  Source: A2 Table 18
+
+  Verification: golden-set extraction and low-confidence fixture tests
+
+  Implementation: handlers/signals/signals.go, triage/ingest.go, ai/ai.go, fixtures/
+
+  Label: UC | Priority: Must | Slice: Partial (pasted meeting note only)

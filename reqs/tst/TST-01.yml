@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: |
+  TST-01: TestPublishWithoutApprovalIsRejected
+level: 1.0
+links:
+- BR-01: 3LsY8Tt4pAzJpQ4pAjQOIBziJ25aBKpOJNLnOJZXwiY=
+- BREQ-05: wS-QMWWFvJ5MW9446apTfiOw7BTyWVfuUoFNMdsu5DU=
+- G-1: Ln5p2oE-oBY5HN1PRPvx2fVFBWBkshPAqZzP6bag3WU=
+normative: true
+ref: triage_test.go
+reviewed: 9hEf6D2f83zkhvQkot1gc_FiuXtToFpTy9k1u11QprU=
+text: |
+  Test: TestPublishWithoutApprovalIsRejected
+
+  Verifies the requirements listed in TRACEABILITY.md for this test (see links).

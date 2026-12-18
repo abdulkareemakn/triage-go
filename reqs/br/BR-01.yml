@@ -1,0 +1,25 @@
+active: true
+derived: false
+header: |
+  BR-01: Publication needs explicit Publisher approval (P1 needs confirmation and note)
+level: 1.0
+links:
+- BREQ-05: wS-QMWWFvJ5MW9446apTfiOw7BTyWVfuUoFNMdsu5DU=
+- G-1: Ln5p2oE-oBY5HN1PRPvx2fVFBWBkshPAqZzP6bag3WU=
+normative: true
+ref: review.go
+reviewed: T_vmxTDzZ3-ghYO093uAP1ehviH9X6PBAYMfMsPyoeA=
+text: |
+  Statement: A candidate may be published only after explicit approval by a user with the Publisher role. A P1 candidate also requires a team lead or delegated Publisher, a confirmation step in the bot, and a written note. No automatic publication is permitted.
+
+  Traces to: BREQ-05, G-1; ES-08; enforced by FR-10, FR-12, FR-15, NFR-07; UC-02
+
+  Rationale: The customer will not delegate consequential publication to AI, and a P1 is where a wrong auto-publish causes the most harm.
+
+  Source: Q-16; D-01
+
+  Verification: publish without approval rejected; P1 fixture blocks without note
+
+  Implementation: triage/review.go, triage/publish.go, handlers/candidates/review.go, resources/js/pages/Candidates/Show.tsx
+
+  Label: BR | Priority: Must | Slice: Yes

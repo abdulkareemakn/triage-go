@@ -1,0 +1,25 @@
+active: true
+derived: false
+header: |
+  FR-05: Low confidence marks "Needs follow-up"
+level: 1.3
+links:
+- BR-02: N1Z36F51lK_RGv5ylLfFXPIM_5DUx5Lp2ggGgs8x4D4=
+- BREQ-01: LX5Vyg0F0ahDVgaoLFHY4tKpZxPSypt5Wo4G8TUQlUc=
+- UC-01: pcSZv44Jo69Bx3KAahZ3zOr5xhHd3gkuphKL4SxR-Wo=
+- UC-02: zh8ly4e37o1HpfbhgqAMqZOipienlIbZ1yC8G_5SBKg=
+normative: true
+ref: ingest.go
+reviewed: 6ZngF1fbJQ7APEIczlk7m8lnDMyewlsP6zR7LlWgXNg=
+text: |
+  Statement: When confidence is below the workspace threshold or a required field is missing, the system shall mark the candidate "Needs follow-up", ask the source owner a question, and store the answer as evidence.
+
+  Traces to: BREQ-01; UC-01, UC-02; BR-02
+
+  Source: Q-11, Q-16
+
+  Verification: low-confidence fixture enters follow-up; approval blocked
+
+  Implementation: triage/ingest.go, triage/review.go
+
+  Label: FR | Priority: Must | Slice: Yes

@@ -1,0 +1,19 @@
+active: true
+derived: false
+header: |
+  BO-1: Reduce signal-to-published-ticket cycle time
+level: 1.0
+links: []
+normative: true
+ref: ''
+reviewed: iN3TDFx0HTeuruXgv47X0qVtbHcKXlq5C0Q9DkQrnXE=
+text: |
+  Statement: Reduce the time from a signal arriving to an approved ticket being published. Metric: median and 90th-percentile working-hours cycle time. Baseline 2.5 business days (provisional). Target: median at most 4 working hours; 90th percentile at most 1 business day; two quarters after pilot start.
+
+  Traces to: addresses BP-1, BP-3; supported by PO-1, PO-2, PO-4, PO-6
+
+  Source: A1 Table 5
+
+  Verification: ticket_published minus signal_ingested, working hours (A1 Table 11)
+
+  Label: BO | Priority: Must | Slice: No

@@ -77,9 +77,14 @@ linked; they remain in the text.
 
 ## References and tests
 
-- `ref` holds the implementing files from `TRACEABILITY.md` for the 19 items
-  marked Slice **Yes** or **Partial**; it is empty for the 11 **Slice: No**
-  items.
+- Doorstop 3.2's `ref` field is a single external reference validated by
+  `reference_finder` (basename match or text search); a comma-separated list of
+  files fails validation with `external reference not found`. `ref` therefore
+  holds the basename of the first implementing file from `TRACEABILITY.md`
+  (for example `review.go`), and the full implementing-file list from that
+  table is also kept verbatim in `text` under `Implementation:`. `ref` is empty
+  for the 11 **Slice: No** items; those items also have no `Implementation:`
+  line.
 - `TST-01` .. `TST-10` correspond to the ten real tests named in
   `TRACEABILITY.md`. Each test item links to the requirements that table credits
   it with verifying. Untested requirements (`UREQ-01` is manual-demo only, and

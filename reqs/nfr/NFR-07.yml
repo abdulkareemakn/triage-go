@@ -1,0 +1,24 @@
+active: true
+derived: false
+header: |
+  NFR-07: Auditability
+level: 1.2
+links:
+- BO-5: Ez2otwl9nG24SD3Nmdqg-kzMp6MDAS6Hu_CbQzN7xkE=
+- BR-01: 3LsY8Tt4pAzJpQ4pAjQOIBziJ25aBKpOJNLnOJZXwiY=
+- BREQ-05: wS-QMWWFvJ5MW9446apTfiOw7BTyWVfuUoFNMdsu5DU=
+normative: true
+ref: audit.go
+reviewed: zMsJgBsfIR60mwLb3zZZxUz0h_j_4rCswhnH7L8SxUg=
+text: |
+  Statement: 100% of candidate, approval, publication, role, integration, and billing transitions logged; immutable for one year; export within 24 hours; correlation IDs for every action.
+
+  Traces to: BREQ-05; BO-5; FR-21; BR-01
+
+  Source: Q-17
+
+  Verification: audit coverage test, log inspection
+
+  Implementation: triage/audit.go, resources/js/pages/Audits/Index.tsx
+
+  Label: NFR | Priority: Must | Slice: Partial (logging and correlation IDs; no export)

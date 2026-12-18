@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: |
+  TST-05: TestPublishRetryCreatesExactlyOneIssue
+level: 1.4
+links:
+- BREQ-04: e9Ae7aBHDn1SDShSnKlBhbKsgI1OB_BKNmxuIzy0LJY=
+- FR-15: 52f4UVLECyj2aRp9exHQNhbLZQACgS-bxJ-BEViY0ys=
+- NFR-05: Z7SbavSfucjYnFOJuO5EePn2DPa8NFGbEGTM0ho4auU=
+- UC-02: zh8ly4e37o1HpfbhgqAMqZOipienlIbZ1yC8G_5SBKg=
+normative: true
+ref: triage_test.go
+reviewed: VakxF35OiGygfCiLvsF-tQZe3DLXAWmMtVjcKqT1BbM=
+text: |
+  Test: TestPublishRetryCreatesExactlyOneIssue
+
+  Verifies the requirements listed in TRACEABILITY.md for this test (see links).

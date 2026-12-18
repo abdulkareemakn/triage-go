@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: |
+  TST-03: TestLowConfidenceNeedsAnAnswerOrOverrideBeforeApproval
+level: 1.2
+links:
+- BR-02: N1Z36F51lK_RGv5ylLfFXPIM_5DUx5Lp2ggGgs8x4D4=
+- FR-05: Jnki3jiARnyPfN59iZkzI2U0O9bZleDWwWY4UP0_K5I=
+- FR-10: B_c5S6c32YC5zx5-u0rTFpfKl_LErud7VD2mauWhBrI=
+normative: true
+ref: triage_test.go
+reviewed: OIZEYMVRP2ReYw3SJr9VjT9c20fttY7EzJu5my9NKKU=
+text: |
+  Test: TestLowConfidenceNeedsAnAnswerOrOverrideBeforeApproval
+
+  Verifies the requirements listed in TRACEABILITY.md for this test (see links).

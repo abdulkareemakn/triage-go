@@ -1,0 +1,22 @@
+active: true
+derived: false
+header: |
+  FR-11: Follow-up question lifecycle
+level: 1.6
+links:
+- BR-02: N1Z36F51lK_RGv5ylLfFXPIM_5DUx5Lp2ggGgs8x4D4=
+- BREQ-01: LX5Vyg0F0ahDVgaoLFHY4tKpZxPSypt5Wo4G8TUQlUc=
+- UC-02: zh8ly4e37o1HpfbhgqAMqZOipienlIbZ1yC8G_5SBKg=
+normative: true
+ref: ''
+reviewed: uwypx49Rw6Kb9HU6GqV2HgjjrFngs9vbZoXN--CPezo=
+text: |
+  Statement: The system shall allow reviewers to ask, answer, remind, and cancel follow-up questions, route them to the source owner, and keep the candidate waiting until answered or overridden.
+
+  Traces to: BREQ-01; UC-02, UC-03; BR-02
+
+  Source: Q-11, Q-16
+
+  Verification: follow-up lifecycle test: ask, answer, remind, cancel, override
+
+  Label: FR | Priority: Must | Slice: No

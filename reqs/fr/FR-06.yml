@@ -1,0 +1,23 @@
+active: true
+derived: false
+header: |
+  FR-06: Related items and human duplicate decision
+level: 1.4
+links:
+- BR-03: oeVvnSS7VSoGqwturfMO9sHuU0A54DBsqcQaDWoeY6Q=
+- BREQ-03: jF8vc2xpP1VERT1d6r3Ce6MYzwh7Wifc0-hQ0CVSE20=
+- UC-01: pcSZv44Jo69Bx3KAahZ3zOr5xhHd3gkuphKL4SxR-Wo=
+- UC-02: zh8ly4e37o1HpfbhgqAMqZOipienlIbZ1yC8G_5SBKg=
+normative: true
+ref: ''
+reviewed: j-xGOoRGoAVwHzVuMbYV3a4CxTmAEwu1uSW5BgMBYaA=
+text: |
+  Statement: The system shall retrieve related feedback, Sentry events, candidates, and published tickets, show the top three with a similarity reason, present link, merge, close, or publish-with-reason options for a possible duplicate, record the reviewer's decision, and prohibit automatic merging.
+
+  Traces to: BREQ-03; UC-01, UC-02; BR-03
+
+  Source: Q-05, Q-07, Q-12; D-03, D-05
+
+  Verification: related-item relevance test; no auto-merge
+
+  Label: FR | Priority: Must | Slice: No

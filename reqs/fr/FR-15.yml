@@ -1,0 +1,25 @@
+active: true
+derived: false
+header: |
+  FR-15: Idempotent publish to the external tracker
+level: 1.7
+links:
+- BR-01: 3LsY8Tt4pAzJpQ4pAjQOIBziJ25aBKpOJNLnOJZXwiY=
+- BREQ-04: e9Ae7aBHDn1SDShSnKlBhbKsgI1OB_BKNmxuIzy0LJY=
+- BREQ-05: wS-QMWWFvJ5MW9446apTfiOw7BTyWVfuUoFNMdsu5DU=
+- UC-02: zh8ly4e37o1HpfbhgqAMqZOipienlIbZ1yC8G_5SBKg=
+normative: true
+ref: publish.go
+reviewed: h2NXUb76y2KMXYC9jrir8FYirpOyI2V-APif9putSks=
+text: |
+  Statement: After approval, the system shall create the external issue idempotently, store the provider, external ID, URL or key, mark the candidate as published, meter the ticket exactly once, and record the audit event.
+
+  Traces to: BREQ-04, BREQ-05; UC-02, UC-03; BR-01, BR-05 (not imported)
+
+  Source: Q-18, Q-20; D-03, D-05
+
+  Verification: publish test; external key and URL stored; audit entry present
+
+  Implementation: triage/publish.go, github/github.go, models/issue.go
+
+  Label: FR | Priority: Must | Slice: Partial (GitHub only; no metering)
