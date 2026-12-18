@@ -40,3 +40,32 @@
 
 - Ran `doorstop publish all docs/public` (output in `docs/doorstop/publish.txt`). Published HTML is at `docs/public/index.html`, with `docs/public/documents/*.html`, `docs/public/traceability.html` and `docs/public/traceability.csv`.
 - Note: with the flat `BO`-root document tree, Doorstop's tree-following traceability matrix lists the `BO` column chains only; the full traceability view is the link graph in the item pages and the table on slide 7.
+
+## Phase 7 — Tests and terminal screenshots
+
+- First `go test ./...` ran while the existing `triage-go-postgres-1` container was stopped and failed to connect to `127.0.0.1:5433`; started that container, reran, and all packages passed (`docs/doorstop/tests.txt`). The suite has 12 feature tests: the 10 requirement tests mapped in `TRACEABILITY.md` plus `TestTheAPIReportsLaravelsVersion` and `TestGuestsChooseARoleBeforeEnteringTheQueue`. The old Kaneo deck says 11; the deck now reports the 12 that actually pass. The Postgres container was stopped again after the work was done (see Phase 9).
+- Used Boron 0.1.0 (`/home/abdulkareem/.local/bin/boron`) with one theme throughout: `-t tokyo-night -b slate -w 110`.
+- Captured all 10 required screenshots from real command runs into `slides/shots/`:
+  - `04-tree.png`: `tree reqs -I '.doorstop.yml|TREE.md' --noreport`
+  - `06-fr10.png`: `bat --no-config --paging=never --style=header,grid --color=always --wrap=character reqs/fr/FR-10.yml` with `BAT_CACHE_PATH=/tmp/bat-cache` because the user bat cache was from an incompatible bat version
+  - `08-validate.png`: `.venv-doorstop/bin/doorstop`
+  - `08-strict.png`: `.venv-doorstop/bin/doorstop --strict-child-check`
+  - `09-diff.png`, `09-suspect.png`, `09-cleared.png`: saved earlier from the BR-02 demo branch runs
+  - `11-gitlog.png`: `git --no-pager log --oneline --decorate -15`
+  - `11-tests.png`: `go test ./... && go test -v ./tests/feature`
+  - `12-first-run.png`: `cat docs/doorstop/first-run.txt`, showing the raw saved first-run output (the first run itself was not screenshotted live)
+- Mistake/fix during capture: the first batch hung because `bat` and `git log` opened pagers under Boron's pty; killed the stuck process and recaptured with `--paging=never` and `git --no-pager`. No screenshot was edited or had output typed into it.
+- Browser screenshots were not taken; the live demo slide has a `> Add screenshot: ...` placeholder.
+
+## Phase 8 — Agent log
+
+- Kept this log updated after each phase and recorded the commands, warnings, fixes, mistakes and limitations above. No application code was modified.
+
+## Phase 9 — Slides, build and PR
+
+- Wrote `slides/slides.md`: 13 slides in Marp using the old deck's front matter/CSS/speaker-note conventions; terminal screenshots reused in `slides/shots/`. No raw HTML in slide bodies, no eyebrows and no decorative rules under titles. Each slide has HTML-comment speaker notes ending with a `Check before presenting:` line.
+- `bunx @marp-team/marp-cli@latest` initially returned `Script not found`; running `bunx @marp-team/marp-cli --version` cached the package, then `bunx @marp-team/marp-cli@latest slides/slides.md -o slides/slides.html` built the deck successfully.
+- Checked the built HTML with headless Chromium (CDP, 1280x720): 13 slides, all 7 inline images loaded, no content overflow. The first layout check found the footer overlapped on slides 11 and 13; reduced the slide 11 image heights and made slide 13 compact, then reran the check cleanly.
+- Left the untracked old Kaneo deck at the repo root (`slides.md`) untouched. `.venv-doorstop/` was excluded locally via `.git/info/exclude` and is not committed. Stopped the `triage-go-postgres-1` container that had been started for tests.
+- Planned rebuild command: `bunx @marp-team/marp-cli@latest slides/slides.md -o slides/slides.html`.
+- This branch is pushed and a PR opened from `docs/doorstop` into `main` (not merging or pushing to `main`).
