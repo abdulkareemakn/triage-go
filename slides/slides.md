@@ -6,39 +6,76 @@ footer: "CSE305 · Triage requirements in Doorstop"
 title: Managing Triage's Requirements in Doorstop
 author: Ahmad Ali, Abdul Kareem, Ahmad Faisal
 style: |
+  @font-face {
+    font-family: "Noto Serif";
+    src: url("fonts/NotoSerif-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Noto Serif";
+    src: url("fonts/NotoSerif-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Noto Serif";
+    src: url("fonts/NotoSerif-Italic.ttf") format("truetype");
+    font-weight: 400;
+    font-style: italic;
+  }
+  @font-face {
+    font-family: "Noto Serif";
+    src: url("fonts/NotoSerif-BoldItalic.ttf") format("truetype");
+    font-weight: 700;
+    font-style: italic;
+  }
   section {
-    font-family: Calibri, "Segoe UI", Arial, sans-serif;
+    font-family: "Allo", "Allo Variable", "Segoe UI", Arial, sans-serif;
     font-size: 27px;
     color: #1F2933;
     background: #FFFFFF;
     padding: 52px 64px 64px 64px;
   }
   h1 {
-    font-family: Cambria, Georgia, serif;
-    color: #0F3D3E;
+    font-family: "Noto Serif", Georgia, serif;
+    color: #0F172A;
     font-size: 1.55em;
     margin-bottom: 0.5em;
   }
-  strong { color: #0F766E; }
+  strong {
+    color: #0F172A;
+    background: #AFCBFF;
+    padding: 0 3px;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
   em { color: #475569; }
-  footer, section::after { color: #6B7280; font-size: 16px; }
+  footer, section::after { color: #64748B; font-size: 16px; }
   table { font-size: 0.82em; width: 100%; border-collapse: collapse; }
-  th { background: #0F3D3E; color: #FFFFFF; text-align: left; }
-  th, td { padding: 6px 12px; border: 1px solid #D1D5DB; }
+  th { background: #AFCBFF; color: #0F172A; text-align: left; }
+  th, td { padding: 6px 12px; border: 1px solid #CBD5E1; }
   td { background: #FFFFFF; }
   blockquote {
-    border: 2px dashed #6B7280;
-    background: #EEF3F2;
-    color: #6B7280;
+    border: 2px dashed #94A3B8;
+    background: #EEF4FF;
+    color: #475569;
     text-align: center;
     padding: 0.6em 1em;
     margin: 0.8em 0;
     font-size: 0.8em;
   }
   blockquote::before, blockquote::after { content: none; }
-  section.title { background: #0F3D3E; color: #EEF3F2; justify-content: center; }
+  section.title { background: #0F172A; color: #E2E8F0; justify-content: center; text-align: center; }
   section.title h1 { color: #FFFFFF; font-size: 2.1em; }
-  section.title strong { color: #FFFFFF; }
+  section.title strong { color: #AFCBFF; background: transparent; padding: 0; }
+  section.title table { width: auto; margin: 0.55em auto; font-size: 0.62em; border-collapse: separate; border-spacing: 8px 0; }
+  section.title th, section.title td { border: 1px solid rgba(175,203,255,0.35); background: rgba(175,203,255,0.08); color: #E2E8F0; padding: 8px 16px; text-align: center; }
+  section.title th { background: rgba(175,203,255,0.16); color: #AFCBFF; font-weight: 600; }
+  section.title p:last-of-type { font-size: 0.8em; color: #AFCBFF; }
+  section.thanks { background: #0F172A; color: #E2E8F0; justify-content: center; text-align: center; }
+  section.thanks h1 { color: #FFFFFF; font-size: 2.3em; }
+  section.thanks strong { color: #0F172A; background: #AFCBFF; padding: 2px 10px; }
   section.big p { font-size: 1.5em; }
   section.compact { font-size: 23px; }
   section.compact h1 { font-size: 1.5em; }
@@ -50,18 +87,22 @@ style: |
 
 # Managing Triage's Requirements in Doorstop
 
-**CSE305 Software Requirement Engineering · Assignment 3**
+| Course Code | Course Title |
+|:---:|:---:|
+| CSE305 | Software Requirement Engineering |
 
-Ahmad Ali FA24-BSE-012 · Abdul Kareem FA24-BSE-123 · Ahmad Faisal FA24-BSE-126
+| Ahmad Ali | Abdul Kareem | Ahmad Faisal |
+|:---:|:---:|:---:|
+| FA24-BSE-012 | FA24-BSE-123 | FA24-BSE-126 |
 
-Instructor: Ms. Maham Saleem
+**Course Instructor:** Ms. Maham Saleem
 
-COMSATS University Islamabad, Lahore Campus · December 2026
+COMSATS University Islamabad, Lahore Campus
 
 <!--
-Introduce the group and the assignment: manage a project's requirements in Doorstop and show how the tool helped. Our tool is Doorstop and our project is Triage.
+Introduce the group and the project: manage a project's requirements in Doorstop and show how the tool helped. Our tool is Doorstop and our project is Triage.
 
-Check before presenting: confirm the group members listed here are the ones presenting.
+Check before presenting: confirm the group members, course instructor and campus listed here are correct and that the ones listed are presenting.
 -->
 
 ---
@@ -325,5 +366,21 @@ Be upfront about the limits. The interview was role-played, which the specificat
 Doorstop is a requirements tool, not a project tracker: it links items, checks traces and publishes HTML, but it has no quality scoring and its strict child check exposes missing links. We chose a flat tree so normal validation stays useful; the four Slice: No objectives remain honest strict-check warnings.
 
 Check before presenting: confirm every claim on this slide and decide whether to deliver the two lesson sentences in your own words.
+-->
+
+---
+
+<!-- _class: thanks -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+# Thank you
+
+**Any questions?**
+
+<!--
+Thank the audience and invite questions. Point back to the repository, the published Doorstop HTML and the PR for follow-up.
+
+Check before presenting: confirm who will take questions and whether the published HTML or demo links should be shared.
 -->
 

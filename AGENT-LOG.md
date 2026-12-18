@@ -63,9 +63,17 @@
 
 ## Phase 9 — Slides, build and PR
 
-- Wrote `slides/slides.md`: 13 slides in Marp using the old deck's front matter/CSS/speaker-note conventions; terminal screenshots reused in `slides/shots/`. No raw HTML in slide bodies, no eyebrows and no decorative rules under titles. Each slide has HTML-comment speaker notes ending with a `Check before presenting:` line.
+- Wrote `slides/slides.md` initially with 13 slides in Marp using the old deck's front matter/CSS/speaker-note conventions; terminal screenshots reused in `slides/shots/`. No raw HTML in slide bodies, no eyebrows and no decorative rules under titles. Each slide has HTML-comment speaker notes ending with a `Check before presenting:` line.
 - `bunx @marp-team/marp-cli@latest` initially returned `Script not found`; running `bunx @marp-team/marp-cli --version` cached the package, then `bunx @marp-team/marp-cli@latest slides/slides.md -o slides/slides.html` built the deck successfully.
 - Checked the built HTML with headless Chromium (CDP, 1280x720): 13 slides, all 7 inline images loaded, no content overflow. The first layout check found the footer overlapped on slides 11 and 13; reduced the slide 11 image heights and made slide 13 compact, then reran the check cleanly.
 - Left the untracked old Kaneo deck at the repo root (`slides.md`) untouched. `.venv-doorstop/` was excluded locally via `.git/info/exclude` and is not committed. Stopped the `triage-go-postgres-1` container that had been started for tests.
 - Planned rebuild command: `bunx @marp-team/marp-cli@latest slides/slides.md -o slides/slides.html`.
 - This branch is pushed and a PR opened from `docs/doorstop` into `main` (not merging or pushing to `main`).
+
+## Slide revision — accent, fonts, title page, closing slide
+
+- Replaced the green accent with `#AFCBFF` and shifted the old dark green surfaces to navy `#0F172A` so the light-blue accent stays readable.
+- Fonts: Allo is installed locally (and is a sans-serif face), so body/UI text now uses `Allo`; headings use `Noto Serif`. Noto Serif was not installed locally, so downloaded the Regular/Bold/Italic/BoldItalic TTF files from Google Fonts into `slides/fonts/` and added `@font-face` rules.
+- Title page: removed the assignment mention and date, changed the label to `Course Instructor`, put the course in a two-column grid and the group members in a three-column grid, and kept the campus line.
+- Added a closing `Thank you` / `Any questions?` slide, bringing the deck to 14 slides.
+- Rebuilt `slides/slides.html` and re-ran the headless Chromium layout check: 14 slides, fonts loaded, no content or footer overflow. Committed and pushed the update to the existing PR.
