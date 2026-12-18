@@ -77,3 +77,4 @@
 - Title page: removed the assignment mention and date, changed the label to `Course Instructor`, put the course in a two-column grid and the group members in a three-column grid, and kept the campus line.
 - Added a closing `Thank you` / `Any questions?` slide, bringing the deck to 14 slides.
 - Rebuilt `slides/slides.html` and re-ran the headless Chromium layout check: 14 slides, fonts loaded, no content or footer overflow. Committed and pushed the update to the existing PR.
+- Visual follow-up after reviewing rendered slides: renamed the title-page heading to `Managing Requirements in Doorstop`, dropped `CSE305` from the footer and title page, replaced the title-page tables with a three-column card grid showing names above IDs, added the `Objective` header to slide 2's table, and added a per-slide rule so slide 6's `FR-10` heading stays on one line. Rebuilt and rechecked all 14 slides in headless Chromium with no overflow.

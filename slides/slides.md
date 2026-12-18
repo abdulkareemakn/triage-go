@@ -2,8 +2,8 @@
 marp: true
 theme: default
 paginate: true
-footer: "CSE305 · Triage requirements in Doorstop"
-title: Managing Triage's Requirements in Doorstop
+footer: "Triage requirements in Doorstop"
+title: Managing Requirements in Doorstop
 author: Ahmad Ali, Abdul Kareem, Ahmad Faisal
 style: |
   @font-face {
@@ -66,34 +66,87 @@ style: |
     font-size: 0.8em;
   }
   blockquote::before, blockquote::after { content: none; }
-  section.title { background: #0F172A; color: #E2E8F0; justify-content: center; text-align: center; }
-  section.title h1 { color: #FFFFFF; font-size: 2.1em; }
-  section.title strong { color: #AFCBFF; background: transparent; padding: 0; }
-  section.title table { width: auto; margin: 0.55em auto; font-size: 0.62em; border-collapse: separate; border-spacing: 8px 0; }
-  section.title th, section.title td { border: 1px solid rgba(175,203,255,0.35); background: rgba(175,203,255,0.08); color: #E2E8F0; padding: 8px 16px; text-align: center; }
-  section.title th { background: rgba(175,203,255,0.16); color: #AFCBFF; font-weight: 600; }
-  section.title p:last-of-type { font-size: 0.8em; color: #AFCBFF; }
+  section.title {
+    background: radial-gradient(circle at 50% 18%, rgba(175,203,255,0.16), transparent 45%), #0F172A;
+    color: #E2E8F0;
+    justify-content: center;
+    text-align: center;
+    padding: 72px 96px 64px 96px;
+  }
+  section.title h1 {
+    color: #FFFFFF;
+    font-size: 2.2em;
+    line-height: 1.08;
+    max-width: 1100px;
+    margin: 0 auto 0.35em auto;
+  }
+  section.title p { margin: 0.25em 0; }
+  section.title p:first-of-type {
+    color: #AFCBFF;
+    font-size: 0.82em;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.9em;
+  }
+  section.title ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    list-style: none;
+    padding: 0;
+    margin: 1.15em auto 1.1em auto;
+    width: 100%;
+    max-width: 900px;
+    font-size: 0.74em;
+  }
+  section.title li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 13px 12px;
+    border-radius: 12px;
+    background: rgba(175,203,255,0.08);
+  }
+  section.title strong { color: #FFFFFF; background: transparent; padding: 0; }
+  section.title li strong { font-weight: 600; }
+  section.title em {
+    color: #AFCBFF;
+    display: block;
+    font-size: 0.76em;
+    font-style: normal;
+    letter-spacing: 0.07em;
+    margin-left: 0;
+  }
+  section.title p strong { color: #AFCBFF; }
+  section.title p:last-of-type {
+    color: #94A3B8;
+    font-size: 0.68em;
+    letter-spacing: 0.02em;
+    margin-top: 0.65em;
+  }
   section.thanks { background: #0F172A; color: #E2E8F0; justify-content: center; text-align: center; }
   section.thanks h1 { color: #FFFFFF; font-size: 2.3em; }
   section.thanks strong { color: #0F172A; background: #AFCBFF; padding: 2px 10px; }
   section.big p { font-size: 1.5em; }
   section.compact { font-size: 23px; }
   section.compact h1 { font-size: 1.5em; }
+  section.fr10 h1 { font-size: 1.3em; white-space: nowrap; }
 ---
 
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-# Managing Triage's Requirements in Doorstop
+# Managing Requirements in Doorstop
 
-| Course Code | Course Title |
-|:---:|:---:|
-| CSE305 | Software Requirement Engineering |
+Software Requirement Engineering
 
-| Ahmad Ali | Abdul Kareem | Ahmad Faisal |
-|:---:|:---:|:---:|
-| FA24-BSE-012 | FA24-BSE-123 | FA24-BSE-126 |
+- **Ahmad Ali**  
+  *FA24-BSE-012*
+- **Abdul Kareem**  
+  *FA24-BSE-123*
+- **Ahmad Faisal**  
+  *FA24-BSE-126*
 
 **Course Instructor:** Ms. Maham Saleem
 
@@ -113,7 +166,7 @@ Triage turns meeting notes, user feedback and Sentry errors into reviewable tick
 
 **AI proposes. A human approves.**
 
-| | Measure |
+| Objective | Measure |
 |---|---|
 | **BO-1** Cycle time | 2.5 business days to a median of at most 4 working hours |
 | **BO-4** Triage effort | 6.5 to at most 3.0 engineer-hours per team per week |
@@ -188,7 +241,7 @@ Check before presenting: confirm the counts and Slice values in requirements.md 
 
 ---
 
-<!-- _class: compact -->
+<!-- _class: compact fr10 -->
 
 # One requirement in depth: FR-10
 
