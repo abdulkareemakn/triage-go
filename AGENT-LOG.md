@@ -12,3 +12,17 @@
 - Created the documents under `reqs/` with `doorstop create -s - -d ...`; details and rationale in `reqs/TREE.md`.
 - Deviation from the recommended layering: all requirement documents are direct children of `BO`, with `TST` also a child of `BO`. Reason: normal `doorstop` warns for untested children when `TST` is under `FR`, and `--strict-child-check` on a branched tree reports structural gaps plus a Doorstop 3.2 nested-tree lookup bug (`_get_prefix_of_children` returns root children for nested documents). Flattening leaves only Slice: No `BO` items as strict-check gaps.
 - Original IDs retained exactly (`BO-1`, `BREQ-01`, `FR-10`, etc.) using `-s -`, per-document digit counts, and `add -n`.
+
+## Phase 3 — Import and link
+
+- Imported all 30 items with `doorstop add -q -n ...` and edited YAML (`header`, `text`, `ref`). Statements were checked programmatically against `requirements.md`: all 30 match verbatim.
+- Each item's text keeps Statement, Traces to, Rationale (where present), Source, Verification, and Label/Priority/Slice. Slice Yes/Partial items also keep the full implementing file list from `TRACEABILITY.md` under `Implementation:`.
+- Created 96 links from the `Traces to` lines plus TST links, omitting reverse references that would create Doorstop cycles (listed in `reqs/TREE.md`).
+- Mistake found in `ref`: first attempt put comma-separated file lists in `ref`; Doorstop rejects this in validation. Fixed by setting `ref` to the basename of the first implementing file (Doorstop's single-reference rule) and moving the full file list into item text. Original erroneous run is preserved in `docs/doorstop/first-run.txt`.
+
+## Phase 4 — Validate
+
+- First run (`docs/doorstop/first-run.txt`) failed with 18 `external reference not found` errors from the comma-separated `ref` values.
+- After the ref fix, validation reported unreviewed changes and suspect links (`docs/doorstop/after-ref-fix.txt`); fixed with `doorstop review all` and `doorstop clear all`. `docs/doorstop/validate.txt` is clean (exit 0, no warnings).
+- `doorstop --strict-child-check` (`docs/doorstop/strict.txt`) reports 19 warnings, all on `BO-1`, `BO-2`, `BO-4`, `BO-5` (missing links from various child documents). All four are marked **Slice: No**; left as the honest specified-not-built gaps per the tree design.
+- Noted Doorstop 3.2 issues: `ref` cannot hold multiple files; nested-tree strict check has a `_get_prefix_of_children` lookup bug (avoided by the flat tree in `reqs/TREE.md`).

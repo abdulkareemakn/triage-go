@@ -1,0 +1,41 @@
+building tree...
+loading documents...
+validating items...
+WARNING: BO: BO-1: no links from document: FR
+WARNING: BO: BO-1: no links from document: UREQ
+WARNING: BO: BO-1: no links from document: TST
+WARNING: BO: BO-1: no links from document: BR
+WARNING: BO: BO-1: no links from document: UC
+WARNING: BO: BO-2: no links from document: FR
+WARNING: BO: BO-2: no links from document: UREQ
+WARNING: BO: BO-2: no links from document: G
+WARNING: BO: BO-2: no links from document: TST
+WARNING: BO: BO-2: no links from document: UC
+WARNING: BO: BO-4: no links from document: FR
+WARNING: BO: BO-4: no links from document: NFR
+WARNING: BO: BO-4: no links from document: UREQ
+WARNING: BO: BO-4: no links from document: TST
+WARNING: BO: BO-4: no links from document: BR
+WARNING: BO: BO-4: no links from document: UC
+WARNING: BO: BO-5: no links from document: FR
+WARNING: BO: BO-5: no links from document: TST
+WARNING: BO: BO-5: no links from document: UC
+
+BO
+│   
+├── FR
+│   
+├── NFR
+│   
+├── UREQ
+│   
+├── G
+│   
+├── TST
+│   
+├── BR
+│   
+├── UC
+│   
+└── BREQ
+
